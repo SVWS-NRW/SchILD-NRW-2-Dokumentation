@@ -31,5 +31,3 @@ Für die Liste der aufnehmenden Schulen muss für alle Schüler unter *Schulbesu
 ![Sortierung-05](/bilder/schild2/auswahl/sortierung-05.png)
 
 Sollten Schüler keine Schule eingetragen haben, so werden diese auf der ersten Seite des Reports gemeinsam ausgegeben.
-
-Quelle: [Sortierung ändern – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Sortierung+%C3%A4ndern&oldid=3214)

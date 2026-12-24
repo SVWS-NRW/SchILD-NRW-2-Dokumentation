@@ -102,5 +102,3 @@ Legen Sie hier fest, wie die Abschnitte benannt werden sollen. Dies ist in der R
 **Dauer einer Unterrichtseinheit**
 
 Standardeinstellung ist 45 Minuten. Hier kann allerdings auf ein anderes Minutenmodell umgestellt werden. Dies ist nur relevant bei der Erzeugung der UVD.txt für die Statistik. Hier wird zu Beginn der Datei übermittelt, wie viele Minuten eine Unterrichtseinheit hat.
-
-Quelle: [Schule bearbeiten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Schule+bearbeiten&oldid=3867)

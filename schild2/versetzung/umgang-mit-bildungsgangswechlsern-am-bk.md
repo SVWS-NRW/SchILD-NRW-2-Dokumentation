@@ -44,5 +44,3 @@ Um dies zu erreichen geht man wie folgt vor:
 6.) Der Duplikatdatensatz wird gelöscht.
 
 7.) Die Sortierreihenfolge kann danach wieder geändert werden.
-
-Quelle: [Umgang mit Bildungsgangswechlsern am BK – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Umgang+mit+Bildungsgangswechlsern+am+BK&oldid=4062)

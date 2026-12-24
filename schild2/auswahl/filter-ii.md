@@ -99,5 +99,3 @@ Eine auf dem Datenträger gespeicherte Filterbedingung mit der Endung .sql kann 
 **Abbruch**
 
 Die Eingabeansicht kann ohne Veränderungen verlassen werden.
-
-Quelle: [Filter II – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Filter+II&oldid=1192)

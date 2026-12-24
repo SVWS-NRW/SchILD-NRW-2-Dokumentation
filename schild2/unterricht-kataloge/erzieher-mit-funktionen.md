@@ -22,5 +22,3 @@ Unter den Personen des Erzieherdatensatzes sehen Sie nun einen grauen Bereich Fe
 Klicken Sie mit der rechten Maustaste in das Feld desjenigen Erziehers, der eine Funktion zugewiesen bekommen soll. Es erscheint die Auswahl *Neuer Eintrag* und *Eintrag löschen*.
 
 Wenn Sie *Neuer Eintrag* wählen, öffnet sich wieder der Katalog mit den Erzieherfunktionen und Sie können den gewünschten Eintrag vornehmen.
-
-Quelle: [Erzieher mit Funktionen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Erzieher+mit+Funktionen&oldid=3592)

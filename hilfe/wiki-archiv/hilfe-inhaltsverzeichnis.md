@@ -31,5 +31,3 @@ Allgemeine Hinweise zu Hilfen finden Sie hier:
 Eine Installationsanleitung zu SchILD-NRW 2 und eine Versionsgeschichte erhalten Sie direkt auf der Homepage:
 
 Schnellinfo: **<http://www.svws.nrw.de/index.php?id=home>**
-
-Quelle: [Hilfe:Inhaltsverzeichnis – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Hilfe%3AInhaltsverzeichnis&oldid=2044)

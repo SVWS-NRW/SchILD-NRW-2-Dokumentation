@@ -11,5 +11,3 @@ Sobald die Ergebnisse der zusätzlichen mündlichen Prüfungen feststehen und un
 Die Ergebnisse der Berechnung können dann unter dem Karteireiter "Abitur" unten links unter Abitur eingesehen werden.
 
 ![GP-AbiturGesamtergebnis](/bilder/zeugnisse/sekundarstufen/gp-abiturgesamtergebnis.jpg)
-
-Quelle: [Gesamtergebnis berechnen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Gesamtergebnis+berechnen&oldid=3633)

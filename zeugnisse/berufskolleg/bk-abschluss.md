@@ -56,6 +56,4 @@ Im unteren Teil der Karteikarte können in einem Feld die Themen der Abschlussar
 
 ![BK-Abschluss-AnlageC-Teil2](/bilder/zeugnisse/berufskolleg/bk-abschluss-anlagec-teil2.png)
 
-Quelle: [BK-Abschluss – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=BK-Abschluss&oldid=4186)
-
-Weitere ursprüngliche Beschreibung: [BKAbschluss – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=BKAbschluss&oldid=1845)
+Weitere ursprüngliche Beschreibung: BKAbschluss – ursprüngliches Wiki

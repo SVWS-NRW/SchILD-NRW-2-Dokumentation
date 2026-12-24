@@ -97,5 +97,3 @@ Sport-1-07a \| 07A \| 2006 \| 2 \| 07 \| SP \| AGGT \| 4 \| 3 \
 **Beispiel 5:** 2-stündiger Sportkurs "Hockey" in Jahrgang 08 im 2. Hj. 2006/07, wird an Partnerschule mit Schulnr. 123456 gegeben
 
 Hockey \|   \| 2006 \| 2 \| 08 \| SP \| AGGT \| 2 \|   \|   \| N \| 123456\
-
-Quelle: [Unterrichtsdaten (als Excel Dateien) importieren – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Unterrichtsdaten+%28als+Excel+Dateien%29+importieren&oldid=1170)

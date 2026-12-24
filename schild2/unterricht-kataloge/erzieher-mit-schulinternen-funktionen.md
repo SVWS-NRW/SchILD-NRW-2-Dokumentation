@@ -15,5 +15,3 @@ Was im Feld unter „Zusatz“ eingetragen wird, zeigt sich bei „Zusatz-Info�
 Mit "Export als Steuerdatei für Serienbrief" wird eine csv-Datei erzeugt, deren Speicherort man wählen (und sich merken) muss. Vor "Nach dem Export Word-Seriendruck starten" kann ein Häkchen gesetzt werden. Es kann ein „Filter auf Funktion“ (nach Auswahl mit Listenknopf) gesetzt werden, so dass nur die Eltern mit der ausgewählten Funktion gezeigt werden.
 
 Mit Schalter "Aufräumen" werden "alle Einträge gelöscht, die mit gelöschten oder nicht-aktiven Schülern verknüpft sind". Da sollte aber Vorsicht geboten sein (Datensicherung!).
-
-Quelle: [Erzieher mit schulinternen Funktionen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Erzieher+mit+schulinternen+Funktionen&oldid=1626)

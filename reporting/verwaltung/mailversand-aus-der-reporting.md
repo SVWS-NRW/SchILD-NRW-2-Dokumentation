@@ -51,5 +51,3 @@ Grundsätzlich gilt folgendes:
 ![500](/bilder/reporting/verwaltung/emailnewfile.png)
 
 ![Emailsettings](/bilder/reporting/verwaltung/emailsettings.png)
-
-Quelle: [Mailversand aus der Reporting – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Mailversand+aus+der+Reporting&oldid=4731)

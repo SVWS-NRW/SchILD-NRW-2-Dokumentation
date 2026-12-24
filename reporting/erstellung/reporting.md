@@ -37,5 +37,3 @@ Im Artikel:
 **[RAP-Funktionen](/reporting/rap)**
 
 werden diese in ihrer Syntax dargestellt und (wo nötig) mit einem Beispiel erklärt.
-
-Quelle: [Reporting – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Reporting&oldid=4707)

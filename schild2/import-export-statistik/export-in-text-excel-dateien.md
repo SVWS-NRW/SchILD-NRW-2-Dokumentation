@@ -55,5 +55,3 @@ Schließen Sie nun den Exportdialog. Schließen oder minimieren Sie auch das Pro
 Sollte Excel nicht mit CSV-Dateien verknüpft sein, so müssen Sie Excel zuerst starten und dann über Datei \> Öffnen gehen. (Achten Sie in diesem Fall darauf, dass Sie im Auswahldialog unten die CSV-Dateien (beziehungsweise Textdateien) und nicht nur Excel-Dateien (\*.XLS) auswählen.)
 
 '*Als Vorlage speichern* Sollten Sie die Einstellungen zu einer Exportdatei öfters benötigen, so empfiehlt es sich diese als Vorlage zu speichern. Diese kann dann später jederzeit wieder mit einer andren Schülerauswahl aus der Liste der gespeicherten Vorlagen genutzt werden.
-
-Quelle: [Export in Text-/Excel-Dateien – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Export+in+Text-%2FExcel-Dateien&oldid=1125)

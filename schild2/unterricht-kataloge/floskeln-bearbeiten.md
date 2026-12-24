@@ -63,5 +63,3 @@ Der Editor steht an folgenden Stellen zur Verfügung:
 Die Filterung kann dann aber manuell aufgehoben oder geändert werden.
 
 Bei den fachbezogenen Floskeln können ein Jahrgang und ein Niveau vergeben werden, so können Sie die Kategorien für den Zeugnisdruck aufbauen.
-
-Quelle: [&quot;Floskeln&quot; bearbeiten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=%22Floskeln%22+bearbeiten&oldid=3914)

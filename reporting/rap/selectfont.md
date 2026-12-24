@@ -36,5 +36,3 @@ end;
 ```
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
-Quelle: [Selectfont – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Selectfont&oldid=98)

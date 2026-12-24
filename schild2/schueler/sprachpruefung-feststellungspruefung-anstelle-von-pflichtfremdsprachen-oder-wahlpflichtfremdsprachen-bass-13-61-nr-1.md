@@ -161,5 +161,3 @@ Fügen Sie den Leistungsdaten ein Fach hinzu:
 - Wochenzeiteinheit: leer
 
 Zeugnisbemerkung: Die Note in Türkisch wurde aufgrund der Sprachprüfung gemäß RdErl. d. KM v. 10.03.1992 (BASS 13-61 Nr. 1) erteilt.
-
-Quelle: [Sprachprüfung (Feststellungsprüfung) anstelle von Pflichtfremdsprachen oder Wahlpflichtfremdsprachen BASS 13-61 Nr. 1 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Sprachpr%C3%BCfung+%28Feststellungspr%C3%BCfung%29+anstelle+von+Pflichtfremdsprachen+oder+Wahlpflichtfremdsprachen+BASS+13-61+Nr.+1&oldid=5927)

@@ -13,5 +13,3 @@ Um in der Beratungssituation die Leistungskurswahl und die Laufbahn besser beurt
 [zurück zum Seitenanfang](#top)
 
 [zurück zum Artikel Lupo:Übergabe der Fachwahlen an Kurs42](/tools/lupo/lupo-uebergabe-der-fachwahlen-an-kurs42)
-
-Quelle: [Lupo:Weitere Laufbahnprüfungen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Lupo%3AWeitere+Laufbahnpr%C3%BCfungen&oldid=5555)

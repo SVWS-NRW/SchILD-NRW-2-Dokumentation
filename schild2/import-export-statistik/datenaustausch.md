@@ -37,5 +37,3 @@ Der Menüpunkt Datenaustausch beinhaltet alle Optionen für den Import und Expor
 [Jahrgänge und Nationalitäten exportieren](/schild2/import-export-statistik/jana-export-jahrgang-und-nationalitaet)
 
 [Export für BAN-Portal](/schild2/import-export-statistik/export-fuer-ban-portal)
-
-Quelle: [Datenaustausch – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Datenaustausch&oldid=5750)

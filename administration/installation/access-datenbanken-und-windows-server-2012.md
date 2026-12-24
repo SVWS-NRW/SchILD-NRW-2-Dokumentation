@@ -23,5 +23,3 @@ Für Server 2008R2 und SMB2 scheint es noch einen Fix zu geben (für Server 2012
 Ansonsten hat bei unseren Tests nur geholfen, auf SMB1 zurückzuschalten. Bei Server2012 geht dies über die Powershell:
 
 <http://support.microsoft.com/kb/2696547/en-us> Veröffentlicht unter Allgemein \| Kommentare deaktiviert für Access Datenbanken und Windows Server 2012
-
-Quelle: [Access-Datenbanken und Windows-Server 2012 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Access-Datenbanken+und+Windows-Server+2012&oldid=3931)

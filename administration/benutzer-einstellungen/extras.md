@@ -65,5 +65,3 @@ Löscht alle Markierungen im [Schülerliste und Auswahl](/einstieg/grundlagen/co
 Zeigt das Protokoll, wenn die o.g. Funktion eingeschaltet wurde.
 
 - [SchILDChat](/hilfe/zusatzprogramme/schildchat-exe)
-
-Quelle: [Extras – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Extras&oldid=3736)

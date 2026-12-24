@@ -21,5 +21,3 @@ Die Datenschutzbeauftragen der Schulen (das können auch kommunal bestellte Pers
 Ein Musterverfahrensverzeichnis für SchILD-NRW 2 stellen wir hier zur Verfügung:
 
 [Downloadlink Verfahrensverzeichnis](/dateien/originaldateien/verfahrensverzeichnis-34512fbd.pdf)
-
-Quelle: [Datenschutzhinweis – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Datenschutzhinweis&oldid=4136)

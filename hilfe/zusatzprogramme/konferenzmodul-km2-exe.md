@@ -101,5 +101,3 @@ Bei der Installation des Programms (genauer beim ersten Aufruf von KM2) wird ein
 
 - Der Ordner **Prot** enthält Protokolldaten im HTML-Format. Für jede Klasse wird eine Protokolldatei angelegt.
 - Der Ordner **Temp** wird temporär für Dateien benötigt, die vom Programm KM2 selbst erzeugt werden. Diese Dateien können nach Programmende wieder gelöscht werden.
-
-Quelle: [Konferenzmodul KM2.exe – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Konferenzmodul+KM2.exe&oldid=5507)

@@ -41,5 +41,3 @@ Dieser Prozess steht allen Kollegen mit der Berechtigung Leistungsdaten (funktio
 ![NE-Teilleitsung-nv](/bilder/schild2/gruppenprozesse/ne-teilleitsung-nv.jpg)
 
 Bei diesem Prozess wählt der eingebende Kollege die Klasse oder den Kurs, die Teilleistungsart und die weiteren Angaben. Diese Teilleistungen werden dann bei den Schülern angelegt und die Note / Bemerkung kann eingegeben werden.
-
-Quelle: [Teilleistungen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Teilleistungen&oldid=3622)

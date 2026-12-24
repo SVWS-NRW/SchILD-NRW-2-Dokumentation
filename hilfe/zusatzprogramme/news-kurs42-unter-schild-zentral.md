@@ -108,5 +108,3 @@ Die ID-Nummern in der linken und rechten Liste sollten dann identisch sein. Spei
 ## Blockung in Datenbank übertragen
 
 Der Export der Blockungsdaten (Kurse, Belegungen bei den Schülern) erfolgt über den Menüpunkt „DB-Zugriff\>\>Blockung in DB exportieren“.
-
-Quelle: [News:Kurs42 unter Schild-Zentral – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=News%3AKurs42+unter+Schild-Zentral&oldid=6063)

@@ -28,5 +28,3 @@ Der Menüpunkt "Auswahl" bietet folgende Unterpunkte für die Filterung an:
 - [Schülergruppe auswählen](/schild2/auswahl/individuelle-schuelergruppe-auswaehlen)
 
 - [Papierkorb zeigen](/schild2/auswahl/papierkorb-zeigen)
-
-Quelle: [Auswahl – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Auswahl&oldid=3707)

@@ -17,5 +17,3 @@ In diesem Fall werden alle, sich in der Auswahl befindlichen Schüler mit all ih
 In diesem Fall geben Sie (zum Beispiel als Klassenlehrer) die Gesamt-Fehlzeiten bei den Schülern ein.
 
 **Hinweis:** Man sollte auf jeden Fall eine Mischeingabe vermeiden. Wurden die Fehlzeiten als Gesamt-Summe eingegeben, so würde die automatische Summenbildung (aus den Zahlen der einzelnen Fächer) diese überschreiben...
-
-Quelle: [Fehlstunden-Summen automatisch berechnen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Fehlstunden-Summen+automatisch+berechnen&oldid=1987)

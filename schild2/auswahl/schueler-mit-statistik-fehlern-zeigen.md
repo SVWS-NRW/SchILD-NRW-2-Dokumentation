@@ -17,5 +17,3 @@ Im Menü Schulverwaltung den Punkt *Statistik/amtliche Schuldaten* und hier *Dat
 **Hinweis:**
 
 Es empfiehlt sich, dieses Prüfverfahren nicht nur zur Haupterhebung zu starten, sondern auch zur Selbstkontrolle im Lauf eines Schuljahres.
-
-Quelle: [Schüler mit Statistik-Fehlern zeigen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Sch%C3%BCler+mit+Statistik-Fehlern+zeigen&oldid=974)

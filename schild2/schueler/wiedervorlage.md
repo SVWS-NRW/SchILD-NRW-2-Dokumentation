@@ -47,5 +47,3 @@ Die ursprüngliche Anleitung nennt zwei Löschfristen: 14 Tage nach dem eingeste
 ## Eintrag für eine Gruppe anlegen
 
 Die Funktion ist auch über [Gruppenprozesse](/schild2/gruppenprozesse/gruppenprozesse?rubrik=schild2) erreichbar. Das Vorgehen für mehrere zuvor ausgewählte Personen beschreibt [Wiedervorlage für Schülergruppen anlegen](/schild2/schueler/eintrag-in-wiedervorlage-machen?rubrik=schild2).
-
-Quelle: [Wiedervorlage – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Wiedervorlage&oldid=1395)

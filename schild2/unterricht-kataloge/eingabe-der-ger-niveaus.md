@@ -29,5 +29,3 @@ Hinweis: Dieses Verfahren funktioniert nur dann, wenn die Sprachenfolgen korrekt
 Anschließend findet man bei allen ausgewählten Schülern das korrekte Referenzniveau:
 
 ![GER-5](/bilder/schild2/unterricht-kataloge/ger-5.jpg)
-
-Quelle: [Eingabe der GeR-Niveaus – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Eingabe+der+GeR-Niveaus&oldid=3121)

@@ -59,5 +59,3 @@ In einem Report können Sie über die Datenquelle "Lehrerfunktionen" als Unterda
 Hier können Sie die fachlehrer- und klassenlehrerbezogenen Benutzeroptionen für den Export nach SchildWeb steuern.
 
 SchildWeb ist ein kostenpflichtiges Modul der Firma Ribeka.
-
-Quelle: [Lehrkräfte – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Lehrkr%C3%A4fte&oldid=1202)

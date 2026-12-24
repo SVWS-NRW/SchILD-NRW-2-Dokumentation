@@ -19,5 +19,3 @@ Sollen Informationen gelöscht werden, muss die Registerkarte "Leeren" genutzt w
 ![GP-Faecheraendern02](/bilder/schild2/gruppenprozesse/gp-faecheraendern02.jpg)
 
 Mit Klicken auf "Änderung durchführen" werden die neuen Daten übernommen.
-
-Quelle: [Details zu Fächern bei Schülern ändern – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Details+zu+F%C3%A4chern+bei+Sch%C3%BClern+%C3%A4ndern&oldid=3614)

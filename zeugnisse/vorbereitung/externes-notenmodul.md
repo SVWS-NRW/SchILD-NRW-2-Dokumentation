@@ -88,5 +88,3 @@ Es werden auch Noten entfernt, wenn im Notenmodul keine Note gegeben wurde.
 **keine Bemerkungen übernehmen**
 
 Sollten Sie in SchILD-NRW 2 schon Bemerkungen eingegeben haben, so würden diese von denen im Notenmodul überschrieben. Mit dieser Einstellung können Sie das verhindern, jedoch werden die Bemerkungen der Notendateien dann auch ignoriert.
-
-Quelle: [Externes Notenmodul – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Externes+Notenmodul&oldid=4736)

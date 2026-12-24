@@ -35,5 +35,3 @@ Diese Exportmöglichkeit ist geschaffen worden, um zum Beispiel Schüler, die sp
 Hier können Sie nur die Grundeinstellungsdaten für den Import in Lupo bereitstellen. Diese Möglichkeit ist zum Beispiel dann sinnvoll, wenn Sie eine leere Lupo-Datei mit Ihren Schuldaten vorbereiten wollen.
 
 Dies kann zum Beispiel der Fall sein, wenn Sie die Schülerdaten aus einem anderen Programm importieren wollen.
-
-Quelle: [Export für Lupo – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Export+f%C3%BCr+Lupo&oldid=1159)

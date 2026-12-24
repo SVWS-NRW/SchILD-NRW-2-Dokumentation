@@ -43,5 +43,3 @@ Sollte es Probleme geben, nutzen Sie die bestehenden [Supportangebote](/schild2/
 :::info
 Zur ausführlichen Anleitung: [Link](/schild2/import-export-statistik/statistik-mit-asdpc "Statistik mit ASDPC").
 :::
-
-Quelle: [Statistik mit ASDPC Übersicht – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Statistik+mit+ASDPC+%C3%9Cbersicht&oldid=5350)

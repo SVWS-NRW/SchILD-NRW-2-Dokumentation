@@ -31,5 +31,3 @@ Ein Doppelklick auf das Memofeld öffnet den aus SchILD-NRW 2 bekannten Textedit
 ![FachbezogeneBem-03](/bilder/zeugnisse/vorbereitung/fachbezogenebem-03.png)
 
 ![FachbezogeneBem-04](/bilder/zeugnisse/vorbereitung/fachbezogenebem-04.png)
-
-Quelle: [Fachbezogene Bemerkungen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Fachbezogene+Bemerkungen&oldid=3238)

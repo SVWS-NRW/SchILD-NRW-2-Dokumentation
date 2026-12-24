@@ -11,5 +11,3 @@ Wurde der Gruppenprozess [Leistungsdaten für das Abitur übernehmen](/zeugnisse
 Sollte es nötig sein, an dieser Stelle den Algorithmus zu übersteuern, so können Sie unter dem Karteireiter "Abitur" einen Doppelklick auf die Punktzahlen durchführen, um damit zwischen Markierung des Kurses (türkis hinterlegt) und Nichtmarkierung des Kurses (weiß hinterlegt) hin- und herzuschalten.
 
 Für einen einzelnen Schüler kann der Prozess auch unter dem Karteireiter "Abitur" durch Klicken auf die Schaltfläche "Kurse algorithmisch markieren" initialisiert werden.
-
-Quelle: [Kurse algorithmisch markieren – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kurse+algorithmisch+markieren&oldid=2028)

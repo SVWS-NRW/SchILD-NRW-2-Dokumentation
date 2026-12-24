@@ -11,5 +11,3 @@ Grundschulen haben hier zum Beispiel bei der Aufnahme der Schülerinnen und Sch�
 Da die Kindergärten nicht, vergleichbar zu Schulnummern, katalogisiert sind, müssen Sie zunächst alle in Frage kommenden Kindergärten hinterlegen, bevor Sie darauf zugreifen können. Theoretisch können Sie die Felder Name, PLZ, Ort, Straße, Telefon, E-Mail und Bemerkungen füllen.
 
 Im gefüllten Katalog ist eine Sortierung nach Name, PLZ, Ort und Benutzerdefiniert möglich. Wollen Sie in Drop-Down-Menüs eine bestimmte Reihenfolge erhalten, ist es notwendig, dass Sie die Einstellung "Benutzerdefiniert" wählen.
-
-Quelle: [Kindergärten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kinderg%C3%A4rten&oldid=455)

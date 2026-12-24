@@ -117,5 +117,3 @@ Felder ohne Eintrag werden als *A - Ohne Abschluss* gewertet.
 :::info
 Die Spalte „voraussichtlich erreichter Abschluss“, die in der Exportdatei nach wie vor ausgewiesen wird, hat für den BAN-Import keine Relevanz. Die Importspezifikation des BAN-Portal-Moduls stellt sicher, dass diese Spalte beim Einlesen in das BAN-Portal ignoriert wird.
 :::
-
-Quelle: [Export für BAN-Portal – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Export+f%C3%BCr+BAN-Portal&oldid=6070)

@@ -15,5 +15,3 @@ Die "Automatischen Prozesse" prüfen, ob alle Schüler einen Lernabschnitt im ak
 Es wird die Volljährigkeit geprüft.
 
 An weiterführenden Schulen (nicht BK) wird das Erreichen der Schulpflicht geprüft.
-
-Quelle: [Automatische Prozesse ausführen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Automatische+Prozesse+ausf%C3%BChren&oldid=1540)

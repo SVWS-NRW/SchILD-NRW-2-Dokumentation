@@ -124,5 +124,3 @@ Die Änderungen an den Leistungsdaten - sowohl Noten als auch Bemerkungstexte we
   ![Klassenspezifische Protokolldatei](/bilder/tools/weitere/km2-protokolldaten-klasse.png)
 
   Klassenspezifische Protokolldatei
-
-Quelle: [Modulbenutzung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Modulbenutzung&oldid=2986)

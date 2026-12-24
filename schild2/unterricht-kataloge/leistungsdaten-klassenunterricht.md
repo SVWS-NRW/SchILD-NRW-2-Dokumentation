@@ -41,5 +41,3 @@ Die Daten sind in drei weiteren Reitern gesammelt:
 
 3.  Ergebnis Versetzungs- und Abschluss-Berechnung:\
     Hier findet man die Ergebnisse der Versetzungs- und Abschlussberechnungen des aktuellen Schülers.
-
-Quelle: [Leistungsdaten Klassenunterricht – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Leistungsdaten+Klassenunterricht&oldid=3145)

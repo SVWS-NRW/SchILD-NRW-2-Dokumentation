@@ -107,5 +107,3 @@ Da SchILD-NRW 2 bei der Plausibilitätsprüfung für diesen Fall keine Fehlermel
 ![ASDPCKorrektur91](/bilder/schild2/schueler/asdpckorrektur91.png)
 
 *Korrektur "Verbleib in Deutschförderung".*
-
-Quelle: [Deutschförderung nach BASS 13-63 Nr. 3 (Stand 29.08.2024) – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Deutschf%C3%B6rderung+nach+BASS+13-63+Nr.+3+%28Stand+29.08.2024%29&oldid=5986)

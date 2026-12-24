@@ -51,5 +51,3 @@ Die einzelnen Menüpunkte werden im Folgenden beschrieben.
 [Lernplattformen](/schild2/unterricht-kataloge/lernplattformen) (in Bearbeitung)
 
 [Amtliche Schulstatistik vorbereiten](/schild2/import-export-statistik/statistik-amtliche-schuldaten)
-
-Quelle: [Schulverwaltung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Schulverwaltung&oldid=5138)

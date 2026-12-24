@@ -54,5 +54,3 @@ Sollte Excel nicht mit CSV-Dateien verknüpft sein, so müssen Sie Excel zuerst 
 Das Ergebnis wird folgendermaßen aussehen und kann nun wie gewohnt weiterverarbeitet werden:
 
 ![Export-Excel-02](/bilder/schild2/import-export-statistik/export-excel-02.png)
-
-Quelle: [Datenexport nach Excel oder OpenOffice-Calc – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Datenexport+nach+Excel+oder+OpenOffice-Calc&oldid=3244)

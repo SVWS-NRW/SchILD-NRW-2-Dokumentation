@@ -61,5 +61,3 @@ Im Richtext muss `<ul>$LISTE$</ul>` oder `<ol>$LISTE$</ol>` eingefügt werden.
 Die Quelle enthält einen unvollständigen Ereignisblock und die auffällige Zeile `lListe:=TStringList.Free;`. Das Beispiel ist als historischer Quelltext erhalten und nicht als lauffähiges vollständiges Reportprogramm bestätigt.
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
-Quelle: [AufzaehlungRTF – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=AufzaehlungRTF&oldid=2077)

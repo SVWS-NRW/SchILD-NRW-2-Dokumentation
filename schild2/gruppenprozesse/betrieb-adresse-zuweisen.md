@@ -9,5 +9,3 @@ Wenn mehrere Schülerinnen oder Schüler in einem Betrieb ihr Praktikum oder ihr
 Hierbei werden die erforderlichen Daten erfragt und anschließend den Schülern zugewiesen. Über den Schaltknopf *Auswahl* gelangt man zu den schon im System verwalteten Adressen.
 
 ![GP-Betriebe-Adressen](/bilder/schild2/gruppenprozesse/gp-betriebe-adressen.png)
-
-Quelle: [Betrieb/Adresse zuweisen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Betrieb%2FAdresse+zuweisen&oldid=3610)

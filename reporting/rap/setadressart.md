@@ -29,5 +29,3 @@ Procedure ReportBeforePrint;
 ```
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
-Quelle: [SetAdressArt – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=SetAdressArt&oldid=109)

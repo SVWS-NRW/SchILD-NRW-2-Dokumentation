@@ -49,8 +49,6 @@ Fall C:
 
 [Weiter zu Installation](/hilfe/zusatzprogramme/s1plan-installation)
 
-Quelle: [S1PLAN:Übersicht – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=S1PLAN%3A%C3%9Cbersicht&oldid=4044)
-
 ## Voraussetzungen und drei Vorgehensweisen
 
 Die folgenden Arbeitsschritte beziehen sich auf [die Originalquelle, Seiten 4–5](/dateien/pdf/s1plan_anleitung.pdf#page=4).

@@ -79,5 +79,3 @@ Diese Schaltfläche kann dazu genutzt werden, die Angaben der Klasse auf die zug
 :::
 
 [Versetzung jahrgangsübergreifender Klassen](/schild2/versetzung/versetzungstabelle-bei-jahrgangsuebergreifenden-klassen)
-
-Quelle: [Klassen-/Versetzungstabelle – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Klassen-%2FVersetzungstabelle&oldid=5741)

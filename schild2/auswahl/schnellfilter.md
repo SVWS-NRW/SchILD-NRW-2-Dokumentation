@@ -55,5 +55,3 @@ Für die amtliche Statistik ist der gespeicherte Status maßgeblich. Der ursprü
 Den gesamten Arbeitsablauf finden Sie unter [Statistik mit ASDPC](/schild2/import-export-statistik/statistik-mit-asdpc).
 
 Für weitere Suchbedingungen nutzen Sie [Filter I](/schild2/auswahl/filter-i) oder das [Auswahlmenü](/schild2/auswahl/auswahl).
-
-Quelle: [Karteikasten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Karteikasten&oldid=400)

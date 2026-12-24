@@ -15,5 +15,3 @@ Dieser Katalog wird von Schulen verwendet, wenn Schulbusse oder andere Transport
 Neben den üblichen Sortiermöglichkeiten kann hier auch nach der Entfernung sortiert werden.
 
 Zusätzlich kann eine Textdatei "Haltestellen.txt" im SchILD-NRW 2-Installationsverzeichnis hinterlegt werden. Wenn das Programm eine Datei mit diesem Namen findet, dann wird der in SchILD-NRW 2 hinterlegte Katalog nicht verwendet, sondern alle Einträge der txt-Datei werden angezeigt.
-
-Quelle: [Haltestellen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Haltestellen&oldid=490)

@@ -39,5 +39,3 @@ Bei Betätigung des Buttons wird SchILD-NRW 2 am Client **sofort** und ohne weit
 Im Statusfenster können einige Meldungen gesehen werden, zum Beispiel über das Starten und Beenden des Servers und welche Clients sich am System angemeldet haben.
 
 Außerdem steht eine Nachrichtenhistorie für die jeweilige Sitzung zur Verfügung.
-
-Quelle: [SchildChat.exe – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=SchildChat.exe&oldid=3752)

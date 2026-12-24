@@ -70,5 +70,3 @@ Folgende Aspekte können bei der Überarbeitung der Ordnerstruktur helfen:
 **Archiv**; hier liegt die alte Ordnerstruktur. dieser Ordner enthält bestimmte Subreports, die von verschiedenen Formularen genutzt werden können. Die Formulare sehen dann vor dem Druck in diesem Ordner nach und laden die Subreports zur Laufzeit.
 
 **Nirvana**; bevor Reports gelöscht werden, liegen sie ein Jahr im Nirvana (und nur dort). Wenn sie im Alltag nicht vermisst wurden, können sie gerne gelöscht werden. *Bitte nie Zeugnisformulare löschen! Diese gehören ins Archiv.*
-
-Quelle: [Einrichtung des Report-Explorers – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Einrichtung+des+Report-Explorers&oldid=4135)

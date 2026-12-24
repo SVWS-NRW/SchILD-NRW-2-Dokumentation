@@ -52,5 +52,3 @@ An dieser Stelle kann zudem eine Excel-Übersicht und eine LibreCalc-Übersicht 
 [LibreCalc - Schulform Jahrgang Nichtversetzte Matrix](/dateien/originaldateien/schulform-jahrgang-nichtversetzte-matrix-50c8e079.ods)
 
 [Excel - Schulform Jahrgang Nichtversetzte Matrix](/dateien/originaldateien/schulform-jahrgang-nichtversetzte-matrix-90b9c252.xlsx)
-
-Quelle: [Serienbrief Nichtversetzte – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Serienbrief+Nichtversetzte&oldid=5863)

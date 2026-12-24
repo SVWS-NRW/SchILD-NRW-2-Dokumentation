@@ -15,5 +15,3 @@ Die Programmreferenz folgt den Menüs und Bereichen der SchILD-NRW 2-Oberfläche
 - [Datenschutzhinweis](/administration/benutzer-einstellungen/datenschutzhinweis?referenz)
 - [Hilfe](/hilfe/probleme/hilfe)
 - [Hauptfenster](/einstieg/grundlagen/hauptfenster?referenz)
-
-Quelle der übernommenen Übersicht: [Inhaltsverzeichnis – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Inhaltsverzeichnis&oldid=5938)

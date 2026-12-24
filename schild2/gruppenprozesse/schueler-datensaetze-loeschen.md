@@ -13,5 +13,3 @@ Es öffnet sich das Fenster "Schüler-Datensätze löschen":
 Man hat hier die Möglichkeit, das nach dem Löschen automatisch angelegte Löschprotokoll auszuschalten. Wird ein Protokoll mit den gelöschten Schülerdaten angelegt, können gegebenenfalls aus dieser Datei die Daten wieder eingelesen werden.
 
 Klicken Sie auf die Schaltfläche "Löschaktion durchführen", erfolgt eine erneute Sicherheitsabfrage. Erst wenn diese mit 'Ja' bestätigt wird, erfolgt die endgültige Löschung der ausgewählten Schülergruppe.
-
-Quelle: [Schüler-Datensätze löschen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Sch%C3%BCler-Datens%C3%A4tze+l%C3%B6schen&oldid=2247)

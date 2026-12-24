@@ -53,8 +53,6 @@ Die unter den Punkten "Benutzerinformation", "Ziel-Ordner" und "Startmenü-Ordne
 **Ende der Installation**\
 Zum Abschluss meldet Prognos die erfolgreiche Installation und bietet gleichzeitig die Möglichkeit, das Programm nach dem Fertigstellen sofort zu starten.
 
-Quelle: [Prognos:Installation – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Prognos%3AInstallation&oldid=5511)
-
 ## Installationshinweise aus der Versionsdokumentation
 
 Die folgenden Arbeitsschritte beziehen sich auf [die Originalquelle, Seiten 1–2](/dateien/pdf/pm2_versionsgeschichte.pdf#page=1).

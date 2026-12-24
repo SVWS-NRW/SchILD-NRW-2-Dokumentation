@@ -59,5 +59,3 @@ Der Menüpunkt "Kataloge" lässt Einstellungen zu folgenden Unterpunkten zu:
 - [Kindergärten](/schild2/unterricht-kataloge/kindergaerten)
 - [Schulen in NRW](/schild2/unterricht-kataloge/schulen-in-nrw)
 - [Andere Schulen und Schulnummern](/schild2/unterricht-kataloge/andere-schulen-und-schulnummern)
-
-Quelle: [Kataloge – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kataloge&oldid=939)

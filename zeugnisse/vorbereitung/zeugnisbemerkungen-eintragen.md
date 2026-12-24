@@ -15,5 +15,3 @@ Nach Aufruf des Prozesses muss ausgewählt werden, um welche Bemerkungsart es si
 Im sich nun öffnenden Fenster können die Bemerkungen eingetragen werden. Durch Setzen des Häkchens unten links steht die Benutzung von Floskeln zur Verfügung. Hierzu muss sich die Datei 'floskeln.txt' im SchILD-NRW 2-Hauptordner befinden.
 
 Die Übernahme der Bemerkungen erfolgt durch Klicken auf die Schaltfläche "OK". Die dann folgende Abfrage dient dazu, eventuell schon vorhandene Eintragungen bei einzelnen Schülern beizubehalten. Diese Abfrage sollte im Zweifel immer mit "Ja" beantwortet werden damit keine Eintragungen verloren gehen.
-
-Quelle: [Zeugnisbemerkungen eintragen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Zeugnisbemerkungen+eintragen&oldid=2060)

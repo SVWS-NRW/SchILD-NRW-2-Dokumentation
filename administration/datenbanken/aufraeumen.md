@@ -13,5 +13,3 @@ Nach dem Aufruf von "Extras/Aufräumen" können Sie das “Schuljahr, in dem auf
 Mit “Fertig“ und OK wird die Aktion beendet.
 
 (Die heutige Festplattenkapazität jedenfalls zwingt nicht zum Löschen. Ob das Löschen von wenigen Lehrern die Nachteile des „Aufräumen“ aufwiegt?? Es wird vor unüberlegtem und voreiligem „Aufräumen“ gewarnt - also nicht nach dem Motto „Alles muss raus“ handeln. Besser wäre es, bei den betreffenden Lehrkräften in Spalte Sichtbar ein – zu setzen.)
-
-Quelle: [Aufräumen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Aufr%C3%A4umen&oldid=1174)

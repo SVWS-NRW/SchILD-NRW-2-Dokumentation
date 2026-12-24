@@ -166,5 +166,3 @@ In LuPO (und SchILD-NRW 2) wurde die APO-GOSt(B)10/G8 in APO-GOSt(B)10 umbenannt
 - Der Prüfungsalgorithmus für die APO-GOST ist aus dem Beta-Status.
 - In der Version 2.0 wird in der Lehrerversion bei eingeschalteter Prüfung der Gesamtlaufbahn nun ein weiterer Reiter „Abiturberechnung“ eingeblendet. Hier können Noten zur prognostischen Beratung einge"geben werden, wobei Lupo die Berechnungen der Gesamtqualifikation und der Abiturergebnisse vornimmt. Dieser Vorschlag kann dann als Grundlage für ein Beratungsgespräch gesehen werden.
 - Vorhandene Laufbahnen und Noten können aus SchILD-NRW 2 importiert werden. Solche importierten Noten werden mit einem kleinen Viereck im Raster gekennzeichnet.
-
-Quelle: [Lupo:Versionsgeschichte – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Lupo%3AVersionsgeschichte&oldid=6009)

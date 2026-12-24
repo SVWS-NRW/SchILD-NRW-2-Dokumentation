@@ -9,5 +9,3 @@ Dieser Gruppenprozess bestimmt aus den Eintragungen der Leistungsdaten in den je
 Die Ergebnisse werden unter [Laufbahninformationen](/schild2/schueler/laufbahninfo) bei der Sprachenfolge eingetragen. Dabei können Sie noch auswählen, ob bestehende Einträge überschrieben werden sollen oder nicht.
 
 Handelt es sich um einen Jahrgang, der nicht "Abgangsjahrgang" ist, werden die Einträge mit offenem Ende erzeugt.
-
-Quelle: [Sprachenfolge aus Leistungsdaten ermitteln – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Sprachenfolge+aus+Leistungsdaten+ermitteln&oldid=1901)

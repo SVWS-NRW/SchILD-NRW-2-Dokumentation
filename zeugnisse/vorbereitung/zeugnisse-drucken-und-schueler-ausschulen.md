@@ -27,5 +27,3 @@ Des Weiteren muss das Entlassdatum angegeben werden. Dieses Datum wird dann, vor
 Klicken Sie nun auf die Schaltfläche "Zeugnisse drucken", wird man aufgefordert, den gewünschten Report auszuwählen, danach muss die Schaltfläche "Fertigstellen" betätigt werden, um den Druck zu starten.
 
 **Hinweis:** Unter "Extras" \> "Globale Einstellungen" \> "Allgemeines" \> "Standard-Reportprogramm" muss der neue Reportexplorer als Standard eingestellt sein
-
-Quelle: [Zeugnisse drucken und Schüler ausschulen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Zeugnisse+drucken+und+Sch%C3%BCler+ausschulen&oldid=3627)

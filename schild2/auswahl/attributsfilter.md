@@ -67,5 +67,3 @@ Der Filter kann verworfen werden. Das Fenster Attributs-Filter definieren schlie
 ![Attributsfilter02](/bilder/schild2/auswahl/attributsfilter02.jpg)
 
 Besonderheit: Wenn Schüler mit einer Löschmarkierung endgültig aus der Datenbank gelöscht werden sollen, so benötigen Sie diesen Filter, um diese zu löschenden Schüler sichtbar zu machen. Dazu setzt man nach Aufruf des Filters das Attribut 'gelöscht' auf 'Ja' und führt die Filterung durch. Anschließend ruft man in einem [Gruppenprozess](/schild2/gruppenprozesse/gruppenprozesse) die Option 'Schülerdatensätze löschen' auf.
-
-Quelle: [Attributsfilter – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Attributsfilter&oldid=1185)

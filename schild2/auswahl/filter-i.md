@@ -38,5 +38,3 @@ Die Abbildung zeigt eine Auswahl aus Jahrgang 8, bei der die Klasse 8b ausgeschl
 Testen Sie den zusammengestellten Filter, bevor Sie ihn übernehmen. Kontrollieren Sie die gefundene Schülergruppe. Anschließend können Sie den Filter übernehmen und für eine spätere Verwendung speichern. Die Schaltflächen arbeiten wie beim [Attributsfilter](/schild2/auswahl/attributsfilter?rubrik=schild2).
 
 Die Anleitung [Schüler mit Filter I auswählen](/schild2/auswahl/benutzung-von-filter-i-001?rubrik=schild2) führt diese Schritte an drei Beispielen von einer einfachen Auswahl bis zu einer Kombination mehrerer Datenbereiche durch.
-
-Quelle: [Filter I – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Filter+I&oldid=1265)

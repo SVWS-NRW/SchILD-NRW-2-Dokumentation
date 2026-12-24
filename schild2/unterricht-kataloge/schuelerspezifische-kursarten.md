@@ -15,5 +15,3 @@ Bitte informieren Sie sich über das Schlüsselverzeichnis von IT.NRW zu den an 
 Die Kursarten sind deshalb schülerspezifisch, weil es unter Umständen eine übergeordnete Kursart zum Kurs geben kann, die dann beim Schülerdatensatz nochmals unterschieden werden muss.
 
 Ein Beispiel wäre der Grundkurs in der gymnasialen Oberstufe, der zur Berechnung des Abiturs bei den Schülern dann aber als Grundkurs schriftlich (GKS) oder Grundkurs mündlich (GKM) eingetragen werden muss.
-
-Quelle: [Schülerspezifische Kursarten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Sch%C3%BClerspezifische+Kursarten&oldid=1609)

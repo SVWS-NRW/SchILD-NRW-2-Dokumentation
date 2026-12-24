@@ -25,5 +25,3 @@ Zum Schuljahreswechsel soll der Status der Schüler, die sich im Februar angemel
 Um den Statuswechsel durchzuführen, wählen Sie den Statusfilter Neuaufnahme aus, so dass alle neu angelegten Schüler in der aktuellen Schülerauswahl enthalten sind. Nun führen Sie die Statusänderung durch, indem Sie den Menüpunkt [Gruppenprozesse](/schild2/gruppenprozesse/gruppenprozesse) wählen und dort unter **Allgemeines** die **Individualdaten ändern** auswählen. Auf dieser Karteikarte geben Sie als Status *Aktiv* an und führen den Gruppenprozess aus. Die Schüler haben nun den gespeicherten Status *Aktiv* und sind sichtbar, wenn dieser im Statusfilter ausgewählt ist.\
 
 ![Statuswechsel](/bilder/einstieg/erste-schritte/statuswechsel.png)
-
-Quelle: [Neuaufnahmen in SchILD-NRW 2 001 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Neuaufnahmen+in+Schild-NRW+001&oldid=2591)

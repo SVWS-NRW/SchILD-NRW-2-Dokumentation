@@ -114,5 +114,3 @@ Unter dem Button "Gliederung-bezogene Einstellungen" können Sie dann diese Eins
 ![Gliederungseinstellungen](/bilder/schild2/unterricht-kataloge/gliederungseinstellungen.jpg)
 
 Bitte beachten Sie, dass Sie die Lernfelder auch unter der Tabelle [Fachklassen](/schild2/unterricht-kataloge/fachklassen) verwalten können. Dies steht Ihnen als Alternative zur Verfügung!
-
-Quelle: [Unterrichtsfächer – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Unterrichtsf%C3%A4cher&oldid=4622)

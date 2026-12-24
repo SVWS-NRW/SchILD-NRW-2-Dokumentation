@@ -190,5 +190,3 @@ Beim Wechsel vom ersten Halbjahr in das zweite Halbjahr werden bei allen Schüle
 ## Weitere Hinweise
 
 Sie können ein Mahndatum entfernen/ändern, indem Sie mit der rechten Maustaste auf das betreffende Mahnhäkchen klicken und im Kontextmenü den Menüpunkt "Mahndatum eingeben" wählen. Sie können in dem folgenden Fenster das Mahndatum löschen oder ändern. Es gibt keinen Gruppenprozess zum Ändern oder Entfernen von Eintragungen zum Mahndatum. Sie sollten das Mahndatum immer erst setzen, wenn der Ausdruck der Mahnschreiben abgeschlossen ist.
-
-Quelle: [Mahnungen drucken – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Mahnungen+drucken&oldid=6067)

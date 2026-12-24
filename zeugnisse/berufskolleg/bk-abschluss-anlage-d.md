@@ -23,5 +23,3 @@ D04 Berufspraktikum Erzieher/innen (Teilzeit) (BP/Erz 2j; TZ)
 D05 AHR (gem. § 2 Abs. 3 Anlage D) (AHR 1j; VZ) FOS13
 
 D06 AHR (gem. § 2 Abs. 3 Anlage D) (AHR 2j; TZ) FOS13
-
-Quelle: [BK-Abschluss:Anlage-D – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=BK-Abschluss%3AAnlage-D&oldid=4746)

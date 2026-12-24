@@ -17,5 +17,3 @@ Bitte klicken Sie die Artikel an, um Informationen zu den dahinter liegenden Sam
 - [Lernabschnitte bearbeiten](/schild2/versetzung/lernabschnitt-individuell-anlegen-bearbeiten)
 - Lernabschnitt mit Standardangaben anlegen
 - [Abschnittsdaten löschen](/schild2/versetzung/abschnittsdaten-loeschen)
-
-Quelle: [Lernabschnitte, Versetzung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Lernabschnitte%2C+Versetzung&oldid=1278)

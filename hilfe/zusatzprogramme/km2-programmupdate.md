@@ -41,5 +41,3 @@ Die einfachste Variante für ein Programm-Update kann mit Hilfe des Programms KM
 - automatisch im Hintergrund gestoppt,
 - ersetzt und
 - wieder gestartet.
-
-Quelle: [KM2-Programmupdate – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=KM2-Programmupdate&oldid=2395)

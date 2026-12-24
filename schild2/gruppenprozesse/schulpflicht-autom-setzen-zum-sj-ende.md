@@ -13,5 +13,3 @@ Da die Schüler zu diesem Zeitpunkt vor den Sommerferien die Schulpflicht eigent
 Die Schüler erhalten mit der Versetzung in aller Regel den Status "Abschluss". Bei diesen Datensätzen wird das nachträgliche Setzen der Schulpflicht oft vergessen, beziehungsweise die "Automatischen Prozesse" nichts mehr an den Datensätzen ändern.
 
 Dieser Menüpunkt hilft dabei, bei dem Abschlussjahrgang der Sekundarstufe 1 (zum Beispiel Jahrgang 10 an der Gesamtschule) den Schulpflichthaken schon kurz vor den Sommerferien zu setzen.
-
-Quelle: [Schulpflicht autom. setzen zum SJ.-Ende – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Schulpflicht+autom.+setzen+zum+SJ.-Ende&oldid=1524)

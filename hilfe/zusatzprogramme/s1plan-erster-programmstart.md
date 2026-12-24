@@ -54,8 +54,6 @@ Falls Beim Klicken auf die obere Menüleiste die ersten Zeilen in den darunter l
 
 [Weiter zu Einrichtung von Kursen](/hilfe/zusatzprogramme/s1plan-einrichtung-von-kursen)
 
-Quelle: [S1PLAN:Erster Programmstart – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=S1PLAN%3AErster+Programmstart&oldid=4028)
-
 ## Datenbankzugriff und Ersteinrichtung
 
 Die folgenden Arbeitsschritte beziehen sich auf [die Originalquelle, Seiten 7–12](/dateien/pdf/s1plan_anleitung.pdf#page=7).

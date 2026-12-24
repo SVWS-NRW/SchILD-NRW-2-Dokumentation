@@ -13,5 +13,3 @@ Wird die Anzeige für die Kursarten gewählt wird direkt unter den Leistungsnote
 Weitere Informationen (Klassenlehrer, Versetzungsentscheidung, Bemerkung,...) zu zurückliegenden Schulhalbjahren erhalten Sie, wenn man in die entsprechende Halbjahresspalte klickt. Daraufhin wird unten im Fenster ein Bereich "Allgemeine Angaben in ..." eingeblendet.
 
 ![Uebersicht-SIa](/bilder/zeugnisse/sekundarstufen/uebersicht-sia.jpg)
-
-Quelle: [Übersicht S I – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=%C3%9Cbersicht+S+I&oldid=2283)

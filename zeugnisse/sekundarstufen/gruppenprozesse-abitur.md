@@ -19,5 +19,3 @@ Bitte klicken Sie die Artikel an, um Informationen zu den dahinter liegenden Sam
 - [Sprachnachweise und Zusatzdaten](/zeugnisse/sekundarstufen/zusatzdaten-latinum-eingeben)
 - [Gesamtfehlstunden berechnen](/zeugnisse/sekundarstufen/gesamt-fehlstunden-berechnen)
 - [Abiturjahr setzen](/zeugnisse/sekundarstufen/abitur-jahr-setzen-fuer-statistik)
-
-Quelle: [Gruppenprozesse Abitur – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Gruppenprozesse+Abitur&oldid=1291)

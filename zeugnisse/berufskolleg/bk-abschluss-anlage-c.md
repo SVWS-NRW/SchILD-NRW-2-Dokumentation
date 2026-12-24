@@ -33,5 +33,3 @@ C11 Fachoberschule Kl. 12B (BK/FHR 3j; TZ)
 C12 Berufsabschluss/Fachhochschulreife (mit Berufspraktikum) BAB/FHR 3,5j; VZ
 
 C13 Berufsabschluss/Fachhochschulreife (gestuft) (BAB/FHR 3j; VZ)
-
-Quelle: [BK-Abschluss:Anlage-C – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=BK-Abschluss%3AAnlage-C&oldid=4743)

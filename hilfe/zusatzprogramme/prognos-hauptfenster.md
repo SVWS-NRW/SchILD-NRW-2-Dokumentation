@@ -206,5 +206,3 @@ Standard ist Auswahl, dass bedeutet, beim Programmstart wird mittels Dialogfenst
 Als Standard ist die Reihenfolge HA bis MSAQ eingestellt, diese Reihenfolge kann aber auch umgekehrt werden.
 
 ##### Bedienungsanleitung
-
-Quelle: [Prognos:Hauptfenster – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Prognos%3AHauptfenster&oldid=5111)

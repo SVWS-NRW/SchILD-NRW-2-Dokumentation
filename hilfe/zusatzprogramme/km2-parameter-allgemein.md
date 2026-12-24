@@ -116,5 +116,3 @@ Angezeigtes Schuljahr 2013 / Angezeigte Klasse 10a. Laut Versetzungstabelle der 
 ## Dialog beenden
 
 **(8)**: Klicken Sie auf "Speichern", um alle Parameter zu speichern und die Änderungen wirksam werden zu lassen, beziehungsweise auf "Abbrechen", um alle möglichen Veränderungen an den Parametern zu verwerfen und um zur Leistungsanzeige zurückzukehren.
-
-Quelle: [KM2 - Parameter - Allgemein – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=KM2+-+Parameter+-+Allgemein&oldid=2984)

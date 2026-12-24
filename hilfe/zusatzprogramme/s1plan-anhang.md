@@ -22,8 +22,6 @@ Führen Sie den Mauszeiger über die verschiedenen Symbole. Die Bedeutungen werd
 
 \[\[S1PLAN:Übernahme von Kursen aus SchILD-NRW 2\|Zurück zu Übernahme von Kursen aus SchILD-NRW 2\]
 
-Quelle: [S1PLAN:Anhang – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=S1PLAN%3AAnhang&oldid=4075)
-
 ## Steuerdateien, Druckdesigner und Optimierung
 
 Die folgenden Arbeitsschritte beziehen sich auf [die Originalquelle, Seiten 31–32](/dateien/pdf/s1plan_anleitung.pdf#page=31).

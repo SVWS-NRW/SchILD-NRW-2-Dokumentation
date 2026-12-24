@@ -17,5 +17,3 @@ Dieses Inhaltsverzeichnis führt durch das LuPO-Handbuch. Für die Arbeit im Pro
 - [Fachwahlen auswerten](/tools/lupo/lupo-auswertung-der-fachwahlen)
 - [Fachwahlen an Kurs42 übergeben](/tools/lupo/lupo-uebergabe-der-fachwahlen-an-kurs42)
 - [Weitere Laufbahnprüfungen](/tools/lupo/lupo-weitere-laufbahnpruefungen)
-
-Quelle: [Lupo:Handbuch – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Lupo%3AHandbuch&oldid=5546)

@@ -532,5 +532,3 @@ Die \*-Anmerkungen im Beleg verweisen für Details auf die entsprechenden Sektio
 ##### Weitere "Weitere Belege"
 
 Mitunter sind noch weitere "Weitere Belege" in Ihrer Statistik auszufüllen oder hier aufgeführte werden in einem bestimmten Jahr nicht (weiter) erhoben. Ob und welche dies sind, hängt vom Schuljahr beziehungsweise der Schulform Ihrer Schule ab.
-
-Quelle: [Statistik mit ASDPC Haupterhebung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Statistik+mit+ASDPC+Haupterhebung&oldid=5313)

@@ -65,5 +65,3 @@ Sind im oberen Menüpunkt die Vorlagen zugeordnet worden, so können hier die Te
 Dabei werden diese dann gruppenweise in einem Ordner abgelegt.
 
 Bitte entnehmen Sie hier die Vorgehensweise: [Textzeugnisse drucken](/zeugnisse/grundschule/textzeugnisse-drucken).
-
-Quelle: [Druckausgabe – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Druckausgabe&oldid=2415)

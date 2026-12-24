@@ -13,5 +13,3 @@ Diese Übersicht lässt sich durch Klicken auf das Excel-Symbol als Tabelle expo
 Wenn Sie auf die Unter-Karteikarte **Leistungsübersicht** wechseln, bekommen Sie die Leistungsdaten aller angelegten Abschnitte angezeigt. Auch diese Übersicht lässt sich durch Klicken auf das Excel-Symbol als Tabelle exportieren.
 
 ![Gesamtueb-Leistungsdaten](/bilder/zeugnisse/sekundarstufen/gesamtueb-leistungsdaten.png)
-
-Quelle: [Gesamtübersicht – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Gesamt%C3%BCbersicht&oldid=1941)

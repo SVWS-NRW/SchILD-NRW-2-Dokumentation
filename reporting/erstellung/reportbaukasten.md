@@ -328,5 +328,3 @@ Für Zeugnisse oder Übersichten, die auf Abiturdaten, Sprachenfolge oder die Da
 Diese Laufbahnübersicht zeigt die Noten eines jeden Quartales (QT) an. Sie entspricht ansonsten der Laufbahnübersicht in Beispiel 7.
 
 Im Ereignis *ReportBeforePrint* wird dafür *SetQuartalsnotenInUebersicht(true)* gesetzt.
-
-Quelle: [Reportbaukasten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Reportbaukasten&oldid=4830)
