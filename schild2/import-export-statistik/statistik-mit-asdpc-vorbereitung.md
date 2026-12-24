@@ -70,5 +70,3 @@ SchILD-NRW 2 bietet eine Gesamtprüfung der Daten an, die schon viele Eintragung
 :::info
 Nun ist alles bereit! ✅
 :::
-
-Quelle: [Statistik mit ASDPC Vorbereitung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Statistik+mit+ASDPC+Vorbereitung&oldid=5308)

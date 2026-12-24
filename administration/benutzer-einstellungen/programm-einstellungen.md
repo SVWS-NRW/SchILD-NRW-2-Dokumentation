@@ -356,5 +356,3 @@ Sollte in Ihrer Netzwerkumgebung ein Proxy-Server zwischengeschaltet sein, so tr
 Kennwort für Synchronisation zurücksetzen
 
 SchILD-NRW 2 benötigt für die Übertragung zur Schildweb-Datenbank ein Passwort, damit keine Übertragung aus einer beliebigen Datenbank geschehen kann. Wenn Sie das Passwort zurücksetzen, müssen Sie das auch in Ihrer Schildweb-Umgebung tun, eine Anleitung dazu finden Sie in Ihrer Schildweb-Dokumentation.
-
-Quelle: [Programm-Einstellungen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Programm-Einstellungen&oldid=4706)

@@ -17,5 +17,3 @@ Es bietet sich aber auch die Möglichkeit, diese Schüler über die [Gruppenproz
 Dabei können Sie die Löschmarkierung einer ganzen Schülergruppe zurücknehmen. (Individualdaten ändern \> Individual Daten I \> Löschmarkierung \> "Nein")
 
 Oder Sie können über den Gruppenprozess [Markierte Schülerdatensätze endgültig löschen](/schild2/gruppenprozesse/schueler-datensaetze-loeschen) eine ganze Gruppe endgültig aus der Datenbank entfernen.
-
-Quelle: [Papierkorb zeigen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Papierkorb+zeigen&oldid=3715)

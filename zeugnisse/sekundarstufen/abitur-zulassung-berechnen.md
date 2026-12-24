@@ -11,5 +11,3 @@ Wurde der Gruppenprozess [Kurse für die Abiturzulassung markieren](/zeugnisse/s
 Die genauen Ergebnisse der Berechnung können dann unter dem Karteireiter "Abitur" unten links unter Block I eingesehen werden.
 
 Für einen einzelnen Schüler kann der Prozess auch unter dem Karteireiter "Abitur" durch Klicken auf die Schaltfläche "Abitur-Zulassung berechnen" initialisiert werden.
-
-Quelle: [Abitur-Zulassung berechnen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Abitur-Zulassung+berechnen&oldid=2029)

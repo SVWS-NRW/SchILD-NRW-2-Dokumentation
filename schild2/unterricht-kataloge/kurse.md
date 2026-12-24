@@ -140,5 +140,3 @@ Hier können nachträglich Eintragungen in "mehrere Jahrgänge" gemacht 
 - Fortschreibungsart änderm
 
 Hier kann für alle markierten Kurse gleichzeitig die Fortschreibungsart umgestellt werden.\
-
-Quelle: [Kurse – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kurse&oldid=3757)

@@ -126,5 +126,3 @@ so werden diese Basisdaten bei dem neu erzeugten Schüler-Datensatz ber
 Löscht die Vorgaben aus der vorangegangenen Funktion.\
 
 [Springe zu Hauptfenster](/einstieg/grundlagen/hauptfenster)
-
-Quelle: [Container – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Container&oldid=1108)

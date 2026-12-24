@@ -17,5 +17,3 @@ Ein "Excel-Export" ist möglich.
 In der Benutzerverwaltung kann über „Benutzergruppen bearbeiten“ bei den Kompetenzen „Vermerke ändern“ (unter "Schüler-Individualdaten") deaktiviert werden.
 
 Die Merkmale bei "Schule bearbeiten" hingegen umfassen schulisch-organisatorische Angaben (wie OGS oder Sprachen) aus einer vorgegebenen, nicht ergänzbaren Liste.
-
-Quelle: [Vermerk-Arten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Vermerk-Arten&oldid=1622)

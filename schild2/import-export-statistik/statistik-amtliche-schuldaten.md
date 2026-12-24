@@ -49,5 +49,3 @@ Aus SchILD-NRW 2 können die Lehrerdaten exportiert werden über Schulverwaltung
 #### Abiturdaten (ABI)
 
 ## Hilfe bei Problemen
-
-Quelle: [Statistik / amtliche Schuldaten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Statistik+%2F+amtliche+Schuldaten&oldid=2543)

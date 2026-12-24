@@ -62,5 +62,3 @@ Sind die Zeugnisvorbereitungen abgeschlossen, kann der Druck der Zeugnisse durch
     ![ZeugnisdruckTut04](/bilder/zeugnisse/vorbereitung/zeugnisdrucktut04.jpg)\
 
     Es folgen weitere Auswahlmöglichkeiten und gegebenenfalls zeugnisspezifische Abfragen. Danach beginnt der Druck.
-
-Quelle: [Zeugnisvorbereitungen und Druck – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Zeugnisvorbereitungen+und+Druck&oldid=2981)

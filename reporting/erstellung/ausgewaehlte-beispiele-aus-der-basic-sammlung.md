@@ -137,5 +137,3 @@ Um die Noten, die schlechter als ausreichend sind, farblich zu markieren, müsse
 ![Leistungsuebersicht-10](/bilder/reporting/erstellung/leistungsuebersicht-10.png)
 
 Über den noten wird in der Leistungsübersicht gekennzeichnet, ob es sich um einen Leistungskurs handelt beziehungsweise ob der Kurs nur mündlich belgt wurde. Die zugehörige Programmierung ist auch im SubReport2, nämlich beim Label 12. In die neu definierte String-Variable **S** wird die Kursart eingelesen. Mit der Funktion *copy* werden die ersten beiden Buchstaben aus **S** ausgelesen und abgeglichen.
-
-Quelle: [Ausgewählte Beispiele aus der BASIC-Sammlung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Ausgew%C3%A4hlte+Beispiele+aus+der+BASIC-Sammlung&oldid=3811)

@@ -137,5 +137,3 @@ Schülerinnen und Schüler, die nicht zum Beratungstermin erscheinen konnten, k�
 [zurück zum Artikel Lupo:Schülerdateien erzeugen](/tools/lupo/lupo-schuelerdateien-erzeugen)
 
 [weiter zum Artikel Lupo:Auswertung der Fachwahlen](/tools/lupo/lupo-auswertung-der-fachwahlen)
-
-Quelle: [Lupo:Der Beratungsprozess – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Lupo%3ADer+Beratungsprozess&oldid=5849)

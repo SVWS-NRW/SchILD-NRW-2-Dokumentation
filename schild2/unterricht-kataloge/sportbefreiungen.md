@@ -15,5 +15,3 @@ Sollte dieser Katalog nicht alle Einträge beinhalten, die Sie für die Schüler
 Eine benutzerdefinierte Sortierreihenfolge kann durch Aktivierung des entsprechenden Buttons (zweite Zeile im Fenster) eingestellt werden. Verschieben Sie hierzu mit Hilfe der Pfeile am rechten Rand Ihre 'Favoriten' nach vorne.
 
 Spätestens durch einen Klick auf 'Reorganisieren' werden die Zahlen in der Spalte 'Sortierung' entsprechend der eingestellten Reihenfolge aktualisiert.
-
-Quelle: [Sportbefreiungen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Sportbefreiungen&oldid=522)

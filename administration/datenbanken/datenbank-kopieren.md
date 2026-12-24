@@ -35,5 +35,3 @@ Klicken Sie dann auf *Kopieren*.
 Rechte Maustaste.... *Einfügen*!
 
 Fertig!
-
-Quelle: [Datenbank kopieren – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Datenbank+kopieren&oldid=3635)

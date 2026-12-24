@@ -33,5 +33,3 @@ Bitte versichern Sie sich, dass diese Dateien zusätzlich in regelmäßigen Abst
 Die Sicherungsdatei ist eine gewöhnliche ZIP-Datei und kann mit allen gängigen Packprogrammen geöffnet werden!
 
 Da der Dateipfad in der ZIP-Datei mitgespeichert wird, kann das SchILD-NRW 2-Tool Daten-Wiederherstellung die Datenbank auch wiederherstellen.
-
-Quelle: [Datensicherung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Datensicherung&oldid=1538)

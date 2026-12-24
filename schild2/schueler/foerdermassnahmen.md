@@ -50,5 +50,3 @@ Dieser Report druckt eine Klassenliste, wobei bei den Schülern, die eine Förde
 2\. [Reportvorlage für abschnittsbezogene Fördermaßnahmen](/dateien/originaldateien/foerdermassnahmen-abschnitt-dv-v01-31efc0cd.zip)
 
 Dieser Report ist nach Schüler ID gruppiert und druckt alle Fördermaßnahmen zu einem Schüler auf eine eigene Seite. Für diesen Report ist es sinnvoll, vorher auf bestehende Fördermaßnahmen zu filtern. Dies geht ab SchILD-NRW 2-Version 2.0.14.1 mit Filter I \> Lernabschnitte! Dieser Report ist geeignet, um in die Dokumentenverwaltung zu drucken.
-
-Quelle: [Fördermaßnahmen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=F%C3%B6rderma%C3%9Fnahmen&oldid=3726)

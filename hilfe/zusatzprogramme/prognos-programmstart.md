@@ -39,8 +39,6 @@ Danach erscheint, wie bei jedem weiteren Programmstart, das folgende Fenster:
 
 ![PM2_Erststart_05](/bilder/tools/pm2/pm2-erststart-05.png)
 
-Quelle: [Prognos:Programmstart – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Prognos%3AProgrammstart&oldid=5339)
-
 ## SchILD-Zugriff, Benutzerdaten und Startparameter
 
 Die folgenden Arbeitsschritte beziehen sich auf [die Originalquelle, Seiten 37–42](/dateien/pdf/pm2_bedienungsanleitung_1.pdf#page=37).

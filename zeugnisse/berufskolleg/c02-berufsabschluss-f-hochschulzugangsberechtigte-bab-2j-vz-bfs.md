@@ -9,5 +9,3 @@ Diese Seite zeigt ein Bildbeispiel zur Abschlussberechnung für den im Titel gen
 Zweijähriger Vollzeitbildungsgang der Berufsfachschule für Hochschulzugangsberechtigte.
 
 ![BK_Abschluss_C02](/bilder/zeugnisse/berufskolleg/bk-abschluss-c02.png)
-
-Quelle: [C02 Berufsabschluss f. Hochschulzugangsberechtigte (BAB 2j; VZ) BFS – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=C02+Berufsabschluss+f.+Hochschulzugangsberechtigte+%28BAB+2j%3B+VZ%29+BFS&oldid=4764)

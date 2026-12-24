@@ -13,5 +13,3 @@ Zusätzlich werden weitere Auswahlmöglichkeiten eingeblendet. Es besteht die M�
 Durch einen einfachen Klick in eine Zelle können Sie einem Schüler/einer Schülerin einen Kurs zuweisen beziehungsweise ihn bei dem Schüler/der Schülerin löschen.
 
 Vor dem Schließen des Fensters müssen Sie die Änderungen in die Leistungsdaten übernehmen.
-
-Quelle: [Kurse zuweisen (mehrere Kurse) – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kurse+zuweisen+%28mehrere+Kurse%29&oldid=3618)

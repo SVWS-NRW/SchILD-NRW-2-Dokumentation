@@ -48,5 +48,3 @@ Im Anschluss können die Schüler im Kasten **Neuaufnahme** aktiviert werden.
 ## Erklärung des Versetzungsalgorithmus
 
 Im Artikel **[Versetzungsmodelle und Fortschreibung](/schild2/versetzung/hochschreibungsalgorithmus)** wird beschrieben, nach welchen Kriterien SchILD-NRW 2 die Hochstufung des Jahrgangs, die Versetzung in die Folgeklasse und die Einteilung in den Status "Abschluss" vornimmt. Dies ist eine sehr technische Erklärung und dient nur als Zusatz für interessierte Nutzer.
-
-Quelle: [Versetzung ins neue Schuljahr / Abschnittswechsel durchführen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Versetzung+ins+neue+Schuljahr+%2F+Abschnittswechsel+durchf%C3%BChren&oldid=4653)

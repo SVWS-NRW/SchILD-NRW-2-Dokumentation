@@ -13,5 +13,3 @@ Im nächsten Menüpunkt unter 'Schulverwaltung' können Sie verschiedene Klassen
 **Hinweis:** Wollen Sie die Markierung bei einer Klasse entfernen, finden diese aber nicht im Auswahlfenster, so ist sie in der Klassen-/Versetzungstabelle bereits auf 'nicht sichtbar' gesetzt worden. Sie erscheint trotz dieser Einstellung aber noch in der Tabelle '**Zugehörige Klassen'**. Dort kann sie, nachdem Sie sie markiert haben, durch das Minussymbol der Steuerleiste entfernt werden (s. Abbildung).
 
 ![Klassen-Abteilungen-02](/bilder/schild2/unterricht-kataloge/klassen-abteilungen-02.jpg)
-
-Quelle: [Klassengruppen/Abteilungen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Klassengruppen%2FAbteilungen&oldid=1357)

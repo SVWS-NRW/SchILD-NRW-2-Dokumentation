@@ -74,5 +74,3 @@ Im Folgenden werden die einzelnen Karteireiter aufgelistet und in ihren Artikeln
 Am unteren Fensterrand zeigt die Statuszeile die Position des ausgewählten Datensatzes, die Sortierung der Schülerliste und die aktive Filterbedingung.
 
 Springe zu [Das Programm im Überblick](/einstieg/grundlagen/schild-nrw-index)
-
-Quelle: [Hauptfenster – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Hauptfenster&oldid=4287)

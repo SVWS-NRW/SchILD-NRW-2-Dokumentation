@@ -28,8 +28,6 @@ Geben Sie nach Klick auf „Weiter“ gegebenenfalls Benutzerinformationen an un
 
 [Weiter zu Erster Programmstart](/hilfe/zusatzprogramme/s1plan-erster-programmstart)
 
-Quelle: [S1PLAN:Installation – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=S1PLAN%3AInstallation&oldid=4015)
-
 ## Programm installieren
 
 Die folgenden Arbeitsschritte beziehen sich auf [die Originalquelle, Seiten 6–6](/dateien/pdf/s1plan_anleitung.pdf#page=6).

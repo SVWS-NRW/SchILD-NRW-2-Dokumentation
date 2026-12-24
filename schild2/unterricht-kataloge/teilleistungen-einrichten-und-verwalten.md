@@ -43,5 +43,3 @@ Hier gibt man bei den *Auswahlkriterien* zunächst das Fach und die Teilleistung
 In SchILD-NRW 2 gibt es bisher keine Möglichkeit, die Teilleistungen der Schüler in einer Übersicht direkt zu sehen. Einzelne Teilleistungen können Sie sich direkt beim Schüler für jedes Fach einzeln aufrufen, indem man in der Spalte *Teilleistung* auf *Bearbeiten* klickt.
 
 Wenn man eine Übersicht sehen möchte, müssen Sie einen passenden Report verwenden.
-
-Quelle: [Teilleistungen einrichten und verwalten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Teilleistungen+einrichten+und+verwalten&oldid=5289)

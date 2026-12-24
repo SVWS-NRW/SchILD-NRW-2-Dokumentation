@@ -51,5 +51,3 @@ Dieses Feld kann auch ein (unsichtbares) Datenfeld mit der SchülerID sein, um s
 ![Dokumentenverwaltung-07](/bilder/administration/benutzer-einstellungen/dokumentenverwaltung-07.png)
 
 Jetzt kann der Report wie gewohnt mit Doppelklick gedruckt werden, es erscheint dann das Druckmenü mit den zusätzlichen Auswahlmöglichkeiten *Drucker mit Archivierung* oder *nur Archivierung (in Dokumentenverwaltung)*.
-
-Quelle: [Dokumentenverwaltung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Dokumentenverwaltung&oldid=3436)

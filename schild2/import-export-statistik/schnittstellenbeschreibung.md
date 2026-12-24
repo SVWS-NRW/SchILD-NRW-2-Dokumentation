@@ -1114,5 +1114,3 @@ In folgenden Fällen müssen aber andere Einträge verwendet werden:
 | AB4 | GK |
 | GKM | GK |
 | GKS | GK |
-
-Quelle: [Schnittstellenbeschreibung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Schnittstellenbeschreibung&oldid=6062)

@@ -392,8 +392,6 @@ SchILD-NRW 2-Dateien In diesem Fall müssen sich die Zusatzdateien in den folgen
 
 Auf das Verzeichnis \\\Server\SchILD-Dateien wird für alle Nutzer ein Schreib- und Leserecht benötigt.
 
-Quelle: [SchILD-NRW 2 Installation – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Schild-NRW+Installation&oldid=6059)
-
 ## MySQL-Anbindung im dokumentierten Installationsbeispiel
 
 Die folgenden Arbeitsschritte beziehen sich auf [die Originalquelle, Seiten 2–13](/dateien/originaldateien/schildnrw-mysql-installation-3e4cc65d.pdf#page=2).

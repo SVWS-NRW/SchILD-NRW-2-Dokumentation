@@ -15,5 +15,3 @@ Wie die Abbildung zeigt, hat der Benutzer **L31** als Koordinator der Abteilung 
 siehe auch: [Klassengruppen und Abteilungen](/schild2/unterricht-kataloge/klassengruppen-abteilungen)
 
 Diese Vorgehensweise hat den Vorteil, dass Zuständigkeiten für einzelne Klassen (Abteilungsleitung / Koordination) nur noch an einer Stelle zentral gepflegt werden müssen.
-
-Quelle: [Benutzerverwaltung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Benutzerverwaltung&oldid=3047)

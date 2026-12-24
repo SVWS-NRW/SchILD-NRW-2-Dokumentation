@@ -22,5 +22,3 @@ Die vollständige Verfahrensanleitung wird im Downloadbereich von svws.nrw.de al
 Für die Grundschul-Text-Zeugnisse sind einige Video-Turtorials verfügbar:
 
 [Video ansehen](https://www.youtube-nocookie.com/embed/s4S2L0VCvHg)
-
-Quelle: [Grundschulzeugnisse Textzeugnis – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Grundschulzeugnisse+Textzeugnis&oldid=5515)

@@ -351,5 +351,3 @@ oder besser die zwei ER-Zeilen ersetzen durch:
 3\) Rechnungen durchführen
 
 4\) Re-Import der Daten in Kurs42
-
-Quelle: [Kurs42 To CNF:Hauptseite – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kurs42+To+CNF%3AHauptseite&oldid=4591)

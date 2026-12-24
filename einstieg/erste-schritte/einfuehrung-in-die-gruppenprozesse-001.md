@@ -72,5 +72,3 @@ Problemstellung: Einer gesamten Klasse sollen die Klassenart, die Klassen-Organi
 4.  Um die Eintragungen abzuschließen, klicken Sie auf die Schaltfläche "Übernehmen". Es folgt noch eine Bestätigungsabfrage, dann sind die neuen Daten endgültig übernommen. Bei allen Schülern der ausgewählten Klasse sind nun unter dem Reiter [Individualdaten I](/schild2/schueler/individual-daten-i) beziehungsweise [Daten im aktuellen Halbjahr bearbeiten](/zeugnisse/vorbereitung/akt-halbjahr) die gewünschten Eintragungen vorgenommen worden.\
 
     ![GruppenprozesseTut12](/bilder/einstieg/erste-schritte/gruppenprozessetut12.jpg)\
-
-Quelle: [Einführung in die Gruppenprozesse 001 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Einf%C3%BChrung+in+die+Gruppenprozesse+001&oldid=3598)

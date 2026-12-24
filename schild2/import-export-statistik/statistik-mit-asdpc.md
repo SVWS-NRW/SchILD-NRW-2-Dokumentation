@@ -223,5 +223,3 @@ Achten Sie bei diesen Daten auf den Datenschutz und nutzen Sie sichere Übertrag
 ## Fehlersuche - typische Fehler aus der Praxis
 
 [Häufig in der Praxis auftauchende Fehlerquellen](/schild2/import-export-statistik/statistik-mit-asdpc-fehlersuche)
-
-Quelle: [Statistik mit ASDPC – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Statistik+mit+ASDPC&oldid=5337)

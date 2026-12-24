@@ -13,7 +13,7 @@ Das Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen ist bemü
 
 Die Anforderungen der Barrierefreiheit ergeben sich aus Paragraphen 3 Absätze 1 bis 4 und Paragraph 4 der Barrierefreien-Informationstechnik-Verordnung NRW (BITV NRW), die auf der Grundlage von § 10e Behindertengleichstellungsgesetz (BGG NRW) erlassen wurde.
 
-Die folgende Erklärung zur Barrierefreiheit gilt für den Internetauftritt <https://wiki.svws.nrw.de/mediawiki/> und wurde im Juni 2024 angepasst.
+Die folgende Erklärung zur Barrierefreiheit gilt für den damaligen Internetauftritt des SchILD-NRW-Wikis und wurde im Juni 2024 angepasst.
 
 ## Stand der Vereinbarkeit mit den Anforderungen zur barrierefreien Informationstechnik
 
@@ -66,5 +66,3 @@ Das Schlichtungsverfahren ist kostenlos. Sie brauchen auch keinen Rechtsbeistand
 Telefonisch ist die Ombudsstelle für barrierefreie Informationstechnik NRW unter folgender Rufnummer zu erreichen: 0211 / 855-3451.
 
 Weitere Informationen zur Ombudsstelle für barrierefreie Informationstechnik NRW finden Sie hier: [www.mags.nrw/ombudsstelle-barrierefreie-informationstechnik](https://www.mags.nrw/ombudsstelle-barrierefreie-informationstechnik)
-
-Quelle: [Erklärung zur Barrierefreiheit – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Erkl%C3%A4rung+zur+Barrierefreiheit&oldid=5930)

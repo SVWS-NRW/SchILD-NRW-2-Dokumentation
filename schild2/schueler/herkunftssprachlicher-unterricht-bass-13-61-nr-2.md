@@ -108,5 +108,3 @@ Zeugnisbemerkung: ***"Die Note im Fach HERKUNFTSPRACHE beruht auf einer Sprachen
 ### Leistungsdaten für Abgangszeugnisse und das Abiturzeugnis
 
 Zeugnisbemerkung: ***"Das für HERKUNFTSPRACHE ausgewiesene Niveau wurde durch eine Sprachprüfung nach der Teilnahme am Herkunftssprachlichen Unterricht erreicht.“"***
-
-Quelle: [Herkunftssprachlicher Unterricht BASS 13-61 Nr. 2 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Herkunftssprachlicher+Unterricht+BASS+13-61+Nr.+2&oldid=6028)

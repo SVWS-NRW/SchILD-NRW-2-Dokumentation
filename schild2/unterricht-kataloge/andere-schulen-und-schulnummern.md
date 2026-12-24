@@ -17,5 +17,3 @@ Hierbei ist lediglich das Land, in dem die Herkunftsschule liegt, für die Stati
 Wie weit Sie die anderen Daten (offizielle Bezeichnung, Kürzel, Schulform sowie weitere Adressdaten) eingeben, mögen Sie selbst entscheiden.
 
 Die Einführung eines Kürzels für eine solche Schule ist i.A. nicht notwendig.
-
-Quelle: [Andere Schulen und Schulnummern – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Andere+Schulen+und+Schulnummern&oldid=933)

@@ -17,5 +17,3 @@ Alternativ können Sie auch den Knopf *Drucken* betätigen und dort *Standard-Fo
 ![Drucken-Standard1](/bilder/reporting/verwaltung/drucken-standard1.png)
 
 Es öffnet sich der Ordner Standard des Report-Explorers und Sie können das gewünschte Formular auswählen. (vgl. auch [Reports im Report-Explorer auswählen](/reporting/verwaltung/reportexplorer-aufrufen))
-
-Quelle: [Standard-Formulare drucken – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Standard-Formulare+drucken&oldid=2370)

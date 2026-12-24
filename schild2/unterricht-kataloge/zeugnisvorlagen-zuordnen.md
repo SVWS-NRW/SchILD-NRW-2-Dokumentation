@@ -21,5 +21,3 @@ Die Eingabe eines Gruppen-Namens ist optional. Nach diesem Gruppennamen kann sp�
 Die Zeugnisart kann beim Schüler im Akt. Abschnitt hinterlegt werden.
 
 Die Angabe des Jahrgangs ist ab der Version 2.0.7.1 nicht mehr verpflichtend. Hinweise zum Entfernen des Pflichtfelds Jahrgang entnehmen Sie bitte der Versionsgeschichte.
-
-Quelle: [Zeugnisvorlagen zuordnen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Zeugnisvorlagen+zuordnen&oldid=1799)

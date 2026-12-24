@@ -65,5 +65,3 @@ Der Jahrgang des Schülers bleibt gleich.
 Der Schüler bleibt in der aktuellen Klasse, falls nicht folgende Bedingung erfüllt ist:
 
 Im akt. Halbjahr ist als Folgeklasse eine andere Klasse als die aktuelle Klasse eingetragen. Wenn diese Folgeklasse den gleichen Jahrgang hat wie die aktuelle, wird diese Folgeklasse verwendet, ansonsten wird als Folgeklasse die aktuelle Klasse genommen.
-
-Quelle: [Hochschreibungsalgorithmus – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Hochschreibungsalgorithmus&oldid=2414)

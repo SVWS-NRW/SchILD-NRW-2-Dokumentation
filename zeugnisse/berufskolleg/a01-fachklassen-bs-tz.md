@@ -9,5 +9,3 @@ Diese Seite zeigt ein Bildbeispiel zur Abschlussberechnung für den im Titel gen
 Fachklassen der Berufsschule in Teilzeit.
 
 ![BK_Abschluss_A01](/bilder/zeugnisse/berufskolleg/bk-abschluss-a01.png)
-
-Quelle: [A01 Fachklassen (BS; TZ) – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=A01+Fachklassen+%28BS%3B+TZ%29&oldid=4749)

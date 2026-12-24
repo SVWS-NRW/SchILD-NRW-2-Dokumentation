@@ -30,5 +30,3 @@ Die Einstellungen für den Administrator gliedern sich in zwei Bereiche:
 - Startpasswort "SchILD-NRW 2"
 
 siehe auch [Benutzerrechte in KM2](/administration/benutzer-einstellungen/benutzerverwaltung)
-
-Quelle: [KM2 - Parameter - Administration – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=KM2+-+Parameter+-+Administration&oldid=2983)

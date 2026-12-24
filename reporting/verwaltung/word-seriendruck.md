@@ -25,5 +25,3 @@ Wenn Sie ihre selbst erstellte Steuerdatei verwenden wollen, öffnet sich ein Fe
 Nach Auswahl der Dokument-Vorlage in Word öffnet sich der erstellte Serienbrief im Textverarbeitungsprogramm, den Sie dann speichern und ausdrucken können.
 
 Hinweis: Zur Zeit erwartet SchILD-NRW 2 bei der Verwendung der selbst erstellten Steuerdatei als Serienbrief-Vorlage noch eine **.doc**-Datei.
-
-Quelle: [Word-Seriendruck – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Word-Seriendruck&oldid=2436)

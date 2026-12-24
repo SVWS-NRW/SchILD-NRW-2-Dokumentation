@@ -51,5 +51,3 @@ Für die weiteren Eingabemöglichkeiten unter diesem Reiter findet man eine ausf
 Hat ein Schüler das Abitur bestanden, ist es wichtig, dass bei ihm das Abitur-Jahr gesetzt wird (rechts unten im Fenster). Dies ist für die Statistik und gegebenenfalls weiteren Datenaustausch wichtig, damit zum Beispiel die richtigen Ergebnisse für den Export der Abiturergebnisse zur Verfügung gestellt werden können.
 
 ![Karteireiter-Abitur6](/bilder/zeugnisse/sekundarstufen/karteireiter-abitur6.jpg)
-
-Quelle: [Abitur – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Abitur&oldid=4201)

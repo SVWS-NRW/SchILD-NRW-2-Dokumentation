@@ -49,5 +49,3 @@ Gehen Sie nun auf **Testen**. Die Zahl der gefundenen Datensätze wird Ihnen ang
 ![Einwilligungen007](/bilder/schild2/schueler/einwilligungen007.png)
 
 Wenn dies Ihre Filterkriterien sind, gehen Sie auf **Übernehmen**.
-
-Quelle: [Einwilligungen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Einwilligungen&oldid=5040)

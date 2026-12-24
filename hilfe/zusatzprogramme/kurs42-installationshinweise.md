@@ -26,5 +26,3 @@ Dies kann in Systemen mit eingeschränkten Rechten von Vorteil sein.
 Wenn der Kurs42-Installationsordner und das Kurs42-Arbeitsverzeichnis auf einem verbundenen Netzlaufwerk abgelegt sind, kann das Programm in einer Serverumgebung für mehrere Benutzer betrieben werden. Es wird dann lediglich eine Verknüpfung zur Programmdatei auf dem Desktop der Clients benötigt.
 
 Dies hat den Vorteil, das für alle Benutzer nur eine Installation aktuell gehalten werden muss.
-
-Quelle: [Kurs42:Installationshinweise – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kurs42%3AInstallationshinweise&oldid=5508)

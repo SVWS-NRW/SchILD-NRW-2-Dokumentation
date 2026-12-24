@@ -83,5 +83,3 @@ Um SchILD-NRW 2 möglichst auf dem neuesten Stand zu halten, ist dieser Menüpun
 Nach der Meldung "Der Download des Updates ist komplett..." folgt die Aufforderung: "Bestätigen Sie den Neustart, um das Update zu starten.". Nach Klick auf den Button "Neu starten" sollten Sie die Meldung "Shutdown application to update executable files?" mit "Ja" bestätigen. Danach wird das heruntergeladene Update installiert (gegebenenfalls werden Sie dafür nach einem Admin-Kennwort gefragt).
 
 **Lesen Sie unbedingt die mitgelieferte Versionsgeschichte, um über Änderungen und Neuerungen informiert zu sein!**
-
-Quelle: [Hilfe – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Hilfe&oldid=1432)

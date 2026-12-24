@@ -70,5 +70,3 @@ Aus diesem Grund brauchen Sie auch keine Eingaben explizit zu speichern. Sie kö
 **Rücktransport**
 
 Für den Import nach SchILD-NRW 2 wird lediglich die Notendatei benötigt. Senden Sie also die Datei *Kürzel_2014_1.enz* oder *Kürzel_2014_1.enm* an Ihren SchILD-NRW 2-Administrator zurück. Achten Sie darauf, dass das Notenmodul vor dem Rücktransport geschlossen ist. Dies können Sie daran erkennen, dass die \*.ldb-Datei, die beim Öffnen entsteht, automatisch von Windows geschlossen und gelöscht wird. ![ExtMod-09](/bilder/zeugnisse/vorbereitung/extmod-09.png)
-
-Quelle: [Benutzung des externen Notenmoduls – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Benutzung+des+externen+Notenmoduls&oldid=3456)

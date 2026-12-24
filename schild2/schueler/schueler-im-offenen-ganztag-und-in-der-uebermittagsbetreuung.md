@@ -33,5 +33,3 @@ Filtern Sie anschließend die Schülerinnen und Schüler des offenen Ganztags mi
 Filtern Sie anschließend die Schülerinnen und Schüler des Halbtagsunterrichts. Markieren Sie die Schülerinnen und Schüler, die an der Übermittagsbetreuung teilnehmen. Wenden sie auf die explizit ausgewählten Schülerinnen und Schüler den *Gruppenprozess - Allgemeines* an und ändern die Individualdaten. Setzen Sie im Gruppenprozess auf dem Karteireiter *Individual-Daten II* in der Rubrik *Sonstiges* das Merkmal *Übermittagsbetreuung.*
 
 ![Text](/bilder/schild2/schueler/gruppenprozessorganisationsform.png)![Text](/bilder/schild2/schueler/gruppenprozessmerkmal.png)
-
-Quelle: [Schüler im offenen Ganztag und in der Übermittagsbetreuung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Sch%C3%BCler+im+offenen+Ganztag+und+in+der+%C3%9Cbermittagsbetreuung&oldid=6054)

@@ -33,5 +33,3 @@ end;
 ```
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
-Quelle: [IstInDerGruppe – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=IstInDerGruppe&oldid=57)

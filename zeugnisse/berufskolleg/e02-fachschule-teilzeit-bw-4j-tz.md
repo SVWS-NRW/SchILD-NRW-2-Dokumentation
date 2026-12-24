@@ -9,5 +9,3 @@ Diese Seite zeigt ein Bildbeispiel zur Abschlussberechnung für den im Titel gen
 Vierjähriger Teilzeitbildungsgang der Fachschule.
 
 ![BK_Abschluss_E02](/bilder/zeugnisse/berufskolleg/bk-abschluss-e02.png)
-
-Quelle: [E02 Fachschule Teilzeit (BW 4j; TZ) – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=E02+Fachschule+Teilzeit+%28BW+4j%3B+TZ%29&oldid=4772)

@@ -1207,5 +1207,3 @@ Notenmobil=1
 ## 03.05.2012 (Kurs: Version 3.11.8.258, Noten: Version 2.6.23.27)
 
 - Beim Import der von LuPO erzeugten Leistungsdaten kam es zu einem Fehler, nun behoben.
-
-Quelle: [Kurs42:Versionsgeschichte – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kurs42%3AVersionsgeschichte&oldid=6010)

@@ -41,5 +41,3 @@ Am Ende von EF.2 erfolgt eine zweite Beratungsrunde mit der bestehenden Beratung
 [zurück zum Seitenanfang](#top)
 
 [weiter zum Artikel Lupo:Installation](/tools/lupo/lupo-installation)
-
-Quelle: [Lupo:Einleitung – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Lupo%3AEinleitung&oldid=5579)

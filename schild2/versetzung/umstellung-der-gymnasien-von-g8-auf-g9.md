@@ -51,5 +51,3 @@ Filtern Sie im Anschluss auf gleiche Weise die Stufen 7 bis Q2 und ändern Sie d
 Auch auf dem Unterreiter "Allgemeine Angaben" des Reiters "Akt. Halbjahr" ist die neue Schulgliederung für das Halbjahr zu erkennen.
 
 8\. In den zukünftigen Schuljahren müssen Sie nach der Versetzung die Punkte 3 und 4 für die hochwachsenden Klassen 6 sukzessive wiederholen, da diese durch die Versetzung zunächst in die Gliederung "GY8" rutschen, da der Jahrgang vor der Versetzung noch nicht angepasst werden konnte. Bei Schülern, die im laufenden Schuljahr eine Klasse zurückgehen und bei Schülern, die eine Nachprüfung bestehen, sollten Sie auch immer daran denken, die Gliederung auf dem Unterreiter "Allgemeine Angaben" des Reiters "Akt. Halbjahr" anzupassen.
-
-Quelle: [Umstellung der Gymnasien von G8 auf G9 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Umstellung+der+Gymnasien+von+G8+auf+G9&oldid=5929)

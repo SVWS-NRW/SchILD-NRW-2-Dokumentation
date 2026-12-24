@@ -27,5 +27,3 @@ Datenschutz sollte ernstgenommen werden. Es wäre unverantwortlich und auch nich
 ![Benutzergruppen](/bilder/administration/benutzer-einstellungen/benutzergruppen.png)
 
 Eine spezielle Funktion hat die **Schaltfläche "DB-Version zurücksetzen"**. Bei Updates werden in SchILD-NRW 2 oft neue Felder oder Tabellen angelegt. Kommt es nun genau zu diesem Zeitpunkt zu einen Stromausfall oder einem Netzwerkfehler, so kann es sein, dass die SchILD-NRW 2-Datenbank beim nächsten Aufruf nicht startet, weil eines der neuen Felder nicht gefunden wird. SchILD-NRW 2 bricht dann den Startvorgang ab. Da man dann nicht mehr an der DB arbeiten kann, haben Sie auch keine Möglichkeit diese Felder von SchILD-NRW 2 anlegen zu lassen. Öffnen Sie in einem solchen Fall die externe Benutzerverwaltung und klicken Sie auf den Button "DB-Version zurücksetzen". Beim nächsten Start von SchILD-NRW 2 wird die Update-Routine dann erneut ausgeführt!
-
-Quelle: [Benutzerverwaltung Useradmn.exe – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Benutzerverwaltung+Useradmn.exe&oldid=5740)

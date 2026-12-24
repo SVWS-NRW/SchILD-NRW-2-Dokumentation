@@ -21,5 +21,3 @@ Mit Tastenkombinationen erreichen Sie häufige Funktionen ohne Maus. Die folgend
 | STRG + m         | Filter auf markierte Schüler einschalten            |
 | STRG + b         | Freigabe zur Bearbeitung (bei abgeschalt. Autoedit) |
 | STRG + Umsch + k | Direkteingabe im Klassenfilter                      |
-
-Quelle: [Shortcuts in SchILD-NRW 2 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Shortcuts+in+Schild-NRW&oldid=2371)

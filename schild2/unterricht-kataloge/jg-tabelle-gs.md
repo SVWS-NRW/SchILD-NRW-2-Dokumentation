@@ -76,5 +76,3 @@ Die unten abgebildete Tabelle gibt einen exemplarischen Überblick über die vor
 | Karpfen | JU | F | Karpfen | Karpfen | Regelklasse |
 | Maulwürfe | JU | G | Maulwürfe | Maulwürfe | Regelklasse |
 | Bären | JU | H | Bären | Bären | Regelklasse |
-
-Quelle: [JG-Tabelle-GS – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=JG-Tabelle-GS&oldid=4170)

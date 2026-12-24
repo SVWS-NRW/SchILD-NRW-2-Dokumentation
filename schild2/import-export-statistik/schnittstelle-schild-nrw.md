@@ -27,5 +27,3 @@ Export an Schulträger
 Aufnahmebestätigung importieren
 
 Bitte lesen Sie die Beschreibungen in den jeweiligen Artikeln.
-
-Quelle: [Schnittstelle SchILD-NRW 2 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Schnittstelle+Schild-NRW&oldid=913)

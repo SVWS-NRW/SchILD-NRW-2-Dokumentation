@@ -25,5 +25,3 @@ C:\Schild-NRW\Schild-Reports\Zeugnisse\SJ 2024_25_H1\\
 Die Zeugnisse benötigen keine eigenen Köpfe und Füße.
 
 Öffnen Sie nun die Druckausgabe in SchILD-NRW 2. Sollten die Zeugnisformulare nicht sichtbar sein, so betätigen Sie bitte die Schaltfläche zur Aktualisierung.
-
-Quelle: [Import der Zeugnisformulare in SchILD-NRW 2 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Import+der+Zeugnisformulare+in+Schild-NRW&oldid=5874)

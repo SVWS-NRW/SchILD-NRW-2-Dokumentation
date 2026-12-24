@@ -193,5 +193,3 @@ Das Programm Lupo kann grundsätzlich auch ohne SchILD-NRW 2 verwendet werden. A
 [zurück zum Artikel Lupo:Installation](/tools/lupo/lupo-installation)
 
 [weiter zum Artikel Lupo:Erste Schritte in Lupo](/tools/lupo/lupo-erste-schritte-in-lupo)
-
-Quelle: [Lupo:Vorbereitungen in SchILD-NRW 2 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Lupo%3AVorbereitungen+in+Schild-NRW&oldid=5584)

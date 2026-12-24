@@ -48,5 +48,3 @@ Hier finden Sie Anleitungen von der Installation und Einrichtung bis zur täglic
 - [Teilleistungen einrichten](/schild2/unterricht-kataloge/teilleistungen-einrichten-und-verwalten)
 - [Bildungsgangwechsel am BK](/schild2/versetzung/umgang-mit-bildungsgangswechlsern-am-bk)
 - [Umstellung von G8 auf G9](/schild2/versetzung/umstellung-der-gymnasien-von-g8-auf-g9)
-
-Quelle der übernommenen Übersicht: [SchILD-NRW 2-Tutorials – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=SchILD-NRW 2-Tutorials&oldid=6040)

@@ -27,5 +27,3 @@ Laden Sie die Setup.exe über den Downloadbereich herunter. Führen Sie diese Da
 6.  Wenn in SchILD-NRW 2 bereits Kursdaten eingegeben sein sollten, so rufen Sie den Menüpunkt:
     Abgleich: Kurse / SchILD-NRW 2-Kurse (Alt+A)
     auf und klicken auf "SchILD-NRW 2-Import"
-
-Quelle: [Kursplanung KPlan.exe – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Kursplanung+KPlan.exe&oldid=3913)

@@ -81,5 +81,3 @@ Im Folgenden sollen einige typische Beispiele zeigen, wie eine Tabelle der Stati
 Weiterbildungskollegs
 
 Real-, Haupt-, Sekundarschulen
-
-Quelle: [Statistik-Jahrgänge – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Statistik-Jahrg%C3%A4nge&oldid=3879)

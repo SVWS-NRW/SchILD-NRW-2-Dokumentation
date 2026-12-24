@@ -27,5 +27,3 @@ Nach dem Aufruf des Menüpunktes werden Sie gebeten, einen Zielordner auszuwähl
 Nach einer Bestätigung werden dann alle Schülerfotos der gefilterten Schülergruppe nach dem Muster:
 
 NACHNAME_VORNAME_KLASSE.jpg gespeichert.
-
-Quelle: [Fotos – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Fotos&oldid=1171)

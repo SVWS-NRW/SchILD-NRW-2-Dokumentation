@@ -81,5 +81,3 @@ Epochenunterricht
 \[Datasource\_\_qrySchuelerLeistungenHJ2EP\] Name=\_\_dsSchuelerLeistungenHJ2EP
 
 \[Pipeline\_\_qrySchuelerLeistungenHJ2EP\] Name=\_\_pplnSchuelerLeistungenHJ2EP OpendataSource=1 CloseDataSource=1 SkipWhenNoRecords=0 UserName=xxSchuelerLeistungenHJ2EP
-
-Quelle: [DQ01-Demo.spd – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=DQ01-Demo.spd&oldid=3513)

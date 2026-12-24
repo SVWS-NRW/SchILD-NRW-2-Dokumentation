@@ -17,5 +17,3 @@ Das Reparaturprogramm überprüft dann auf ungültige Verweise und Eintragungen,
 Außerdem wird eine Komprimierung der Datenbank durchgeführt, was bei Access zur einer erheblichen Verkleinerung der Speichergröße führen kann.
 
 Das kann unter Umständen auch den gruppenweisen Druckvorgang von Formularen im Netzwerk beschleunigen.
-
-Quelle: [Datenbank reparieren und komprimieren – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Datenbank+reparieren+und+komprimieren&oldid=4064)

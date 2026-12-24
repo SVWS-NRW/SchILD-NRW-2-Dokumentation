@@ -9,5 +9,3 @@ SchILD-NRW 2 verändert die Größe der Schüler und Lehrerfotos beim Einlesen i
 Sollten Sie eine nachträgliche Skalierung der Fotos wünschen, so kann diese Funktion verwendet werden.
 
 Bitte beachten Sie, dass eine "Höherskalierung" nicht möglich ist!
-
-Quelle: [Fotos neu skalieren – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Fotos+neu+skalieren&oldid=1531)

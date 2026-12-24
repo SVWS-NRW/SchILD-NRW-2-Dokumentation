@@ -11,5 +11,3 @@ Bitte beachten Sie, dass dieser Katalog aus der Statistik Datenbank (Statkue.mdb
 Sie können zu jeder Fachklasse die Lernfelder in einem Richtextfeld führen. Dies ist eine Alternative zu der Eingabe bei den [Unterrichtsfächern](/schild2/unterricht-kataloge/unterrichtsfaecher).
 
 ![Fachklassen](/bilder/schild2/unterricht-kataloge/fachklassen.jpg)
-
-Quelle: [Fachklassen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Fachklassen&oldid=1407)

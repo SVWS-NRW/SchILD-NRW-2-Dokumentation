@@ -11,5 +11,3 @@ Zum doppelten Auftreten kann es kommen, wenn SchILD-NRW 2 über den Datenimport 
 Nach Durchlauf des Gruppenprozesses gibt SchILD-NRW 2 eine Meldung, wie viele Fächereinträge entfernt wurden.
 
 **Hinweis:** Doppelt vorkommende Fächer, die sich durch die Kursart unterscheiden, gelten nicht als gleich!
-
-Quelle: [Doppelte Fächer löschen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Doppelte+F%C3%A4cher+l%C3%B6schen&oldid=1934)

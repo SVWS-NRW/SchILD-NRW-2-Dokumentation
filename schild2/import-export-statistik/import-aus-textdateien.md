@@ -43,5 +43,3 @@ Am Beispiel der Staatsangehörigkeiten soll das Vorgehen erläutert werden.
 Angenommen, in Ihrer Import-Datei ist für die Staatsangehörigkeit der Schüler das entsprechende Kfz-Länderkennzeichen eingetragen. Da SchILD-NRW 2 eine andere Verschlüsselung für diese Information verwendet, ist eine direkte Übernahme dieser Information beim Import nicht möglich. Wenn Sie aber in der Zuordnungstabelle Länderbezeichnungen eine entsprechende Verknüpfung herstellen, so können die Daten dennoch übernommen werden. Die rechte Spalte der Zuordnungstabellen enthält alle in SchILD-NRW 2 "bekannten" Einträge. Wenn Sie nun in der linken Spalte der Zuordnungstabelle die jeweilige Bezeichnungen aus Ihrer Import-Datei eintragen (in diesem Fall also das Kfz-Kürzel), kann beim Import eine Transformation auf die internen Bezeichnungen von SchILD-NRW 2 durchgeführt werden. Dies gilt sinngemäß auch für die Religionszugehörigkeit und die Erzieher-Art.
 
 Für jedes Import-Schema wird ein eigener Satz von Zuordnungstabellen erzeugt.
-
-Quelle: [Import aus Textdateien – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Import+aus+Textdateien&oldid=1126)

@@ -64,5 +64,3 @@ Zu Informationszwecken können hier alle bisher besuchten Schulen aufgelistet we
 Die Eintragung im oberen Bereich kann hierher mit dem "roten Pfeil" übernommen werden.
 
 Zusätzliche Eintragungen können über das "Plussymbol" ergänzt werden.
-
-Quelle: [Schulbesuch – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Schulbesuch&oldid=3679)

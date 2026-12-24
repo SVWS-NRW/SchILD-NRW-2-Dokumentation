@@ -638,7 +638,7 @@ tungsdaten eines Schülers ausdrucken:
 
 Hinweise:
 
-- Um sich zu informieren, welche Datenquellen und Datenfelder für die Bearbeitung von Reports zur Verfügung stehen, ist es hilfreich den Reportdesigner mit einem der beiden oben genannten Reportvorlagen zu starten. Sollten Sie bereits Erfahrung mit dem Bearbeiten von SchILD-Reports besitzen, dürfte Ihnen das Erstellen und Bearbeiten von PM2-Reports keine Probleme bereiten. Siehe auch: https://wiki.svws.nrw.de/mediawiki/index.php?title=Reporting .
+- Um sich zu informieren, welche Datenquellen und Datenfelder für die Bearbeitung von Reports zur Verfügung stehen, ist es hilfreich den Reportdesigner mit einem der beiden oben genannten Reportvorlagen zu starten. Sollten Sie bereits Erfahrung mit dem Bearbeiten von SchILD-Reports besitzen, dürfte Ihnen das Erstellen und Bearbeiten von PM2-Reports keine Probleme bereiten. Siehe auch: [Reporting](/reporting/).
 - Im Dateiordner "\\Vorlagen" befinden sich die Report-Datei PM2_rpt.Vorlage. Immer wenn eine neue Report-Datei angelegt wird, wird in dieser neuen Datei diese Vorlage (sozusagen als Schablone) gespeichert.
 
 ## Ansicht, Rollen und Tastaturkürzel

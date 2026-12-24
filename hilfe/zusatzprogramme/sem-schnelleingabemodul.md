@@ -41,5 +41,3 @@ Hinweis: Die Suchfunktion über die Taste F7 steht nicht zur Verfügung, wenn Si
 Falls Sie bei der Eingabe feststellen, dass der Wohnort (beziehungsweise die Postleitzahl), die zuletzt besuchte Schule oder die Betriebsadresse des Schülers noch nicht in den entsprechenden Katalogen hinterlegt ist, so können Sie die Kataloge ergänzen. Voraussetzung ist aber, dass Sie in der Benutzerverwaltung von SchILD-NRW 2 das Recht zum Ändern von Katalogen haben.
 
 Um einen der genannten Kataloge zu ergänzen, wählen Sie das entsprechende Feld aus (zum Beispiel PLZ bei den Personen- oder Erzieherdaten). Aktvieren Sie nun die Taste Einfg. Es öffnet sich ein separates Fenster, in dem Sie den fehlenden Eintrag eingeben können. Anschließend steht der neue Eintrag zur Auswahl zur Verfügung.
-
-Quelle: [SEM:Schnelleingabemodul – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=SEM%3ASchnelleingabemodul&oldid=3751)

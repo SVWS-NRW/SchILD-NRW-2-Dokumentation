@@ -9,5 +9,3 @@ Der Karteireiter **FHR** wird nur bei den Schülern angezeigt, die das Abitur an
 Der schulische Teil und der berufspraktische Teil sind zu unterscheiden. Eine erfolgreiche Berechnung der schulischen Voraussetzungen bescheinigt noch nicht die vollständige Fachhochschulreife. Einzelheiten erläutert das [Merkblatt des Schulministeriums](/dateien/pdf/merkblatt-zum-erwerb-der-fachhochschulreife.pdf).
 
 ![FHR-Karteikarte](/bilder/zeugnisse/sekundarstufen/fhr-karteikarte.png)
-
-Quelle: [FHR – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=FHR&oldid=1942)

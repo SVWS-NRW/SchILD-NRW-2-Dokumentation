@@ -9,5 +9,3 @@ Mit dem Aufruf des Gruppenprozesses "Klassenunterrichte bearbeiten" erscheint da
 Dieser Gruppenprozess dient der Bearbeitung der nicht-kursgebundenen Fächer der ausgewählten Schüler. Eine genauere Erläuterung ist direkt in dem Fenster nachzulesen.
 
 ![GP-Klassenunterrichtbearbeiten](/bilder/schild2/gruppenprozesse/gp-klassenunterrichtbearbeiten.jpg)
-
-Quelle: [Klassenunterrichte bearbeiten – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Klassenunterrichte+bearbeiten&oldid=3613)

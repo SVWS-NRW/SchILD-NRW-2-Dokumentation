@@ -9,5 +9,3 @@ Dieser Gruppenprozess steht den differenzierenden Schulformen zur Verfügung und
 Man ausgewählt die gewünschte Schülergruppe und weist dieser dann nach Auswahl des Faches einem 'G-Kurs', einem 'E-Kurs' oder 'Fachbezogenem...' beziehungsweise 'Fachunabhängigem Förderunterricht' zu.
 
 Diese Zuweisungen finden sich dann auf Zeugnissen im Unterpunkt 'Zuweisungen' wieder.
-
-Quelle: [Zuweisungen durchführen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Zuweisungen+durchf%C3%BChren&oldid=2078)

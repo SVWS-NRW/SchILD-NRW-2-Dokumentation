@@ -11,5 +11,3 @@ SchILD-NRW 2 prüft an dieser Stelle, ob alle aktiven Schüler einen Lernabschni
 Wenn nein, legt SchILD-NRW 2 diesen Lernabschnitt mit den Angaben aus der [Klassen und Versetzungstabelle](/schild2/unterricht-kataloge/klassen-versetzungstabelle) an.
 
 Diese Funktion ist zum Beispiel nach der Aktivierung aller Neuaufnahmen sinnvoll.
-
-Quelle: [Fehlende Abschnittsdaten anlegen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Fehlende+Abschnittsdaten+anlegen&oldid=1541)

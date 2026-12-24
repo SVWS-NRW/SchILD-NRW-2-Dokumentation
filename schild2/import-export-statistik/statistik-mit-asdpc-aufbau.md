@@ -71,5 +71,3 @@ Eine Sicherung einzuspielen überschreibt den aktuellen Arbeitsstand mit dem der
 ![ASDPC_Inhaltsverzeichnis](/bilder/schild2/import-export-statistik/asdpc-inhaltsverzeichnis.png)
 
 Zum Vergrößern klicken.
-
-Quelle: [Statistik mit ASDPC-Aufbau – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Statistik+mit+ASDPC-Aufbau&oldid=5254)

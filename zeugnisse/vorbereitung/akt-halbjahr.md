@@ -93,5 +93,3 @@ In den Leistungsdaten können die zur Eingabe berechtigten Personen nun auch mit
 ![Fehlzeiten009](/bilder/zeugnisse/vorbereitung/fehlzeiten009.jpg)
 
 ## Ergebnis der Versetzungs-/Abschluss-Berechnung
-
-Quelle: [Akt. Halbjahr – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Akt.+Halbjahr&oldid=3549)

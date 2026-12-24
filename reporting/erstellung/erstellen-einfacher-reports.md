@@ -256,8 +256,6 @@ In der vorgegebenen Version der Kreuztabelle werden die Spaltenüberschriften nu
 
 ![Kreuztabelle-Layout](/bilder/reporting/erstellung/kreuztabelle-layout.png)
 
-Quelle: [Erstellen einfacher Reports – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Erstellen+einfacher+Reports&oldid=4143)
-
 ## Zeugniskopf im Reportdesigner bearbeiten
 
 Die folgenden Arbeitsschritte beziehen sich auf [die Originalquelle, Seiten 1–1](/dateien/originaldateien/ka17-zeugnis-kopf-128afae2.pdf#page=1).

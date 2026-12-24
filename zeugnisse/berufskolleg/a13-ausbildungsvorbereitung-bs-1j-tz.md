@@ -9,5 +9,3 @@ Diese Seite zeigt ein Bildbeispiel zur Abschlussberechnung für den im Titel gen
 Einjähriger Bildungsgang der Berufsschule in Teilzeit.
 
 ![BK_Abschluss_A13](/bilder/zeugnisse/berufskolleg/bk-abschluss-a13.png)
-
-Quelle: [A13 Ausbildungsvorbereitung (BS 1j; TZ) – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=A13+Ausbildungsvorbereitung+%28BS+1j%3B+TZ%29&oldid=4755)

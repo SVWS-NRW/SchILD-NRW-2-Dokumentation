@@ -25,5 +25,3 @@ Oder durch manuelle Eingabe auf der Karte „Personen“ im Fenster „Personeng
 Zum Datenexport werden nach Klick auf „Export“ im dann erscheinenden Fenster „Exportdatei auswählen“ Zielpfad und Dateiname der zu erzeugenden txt-Datei angegeben. Mit „Öffnen“ wird die Exportdatei erstellt. Mit einem Häkchen können Sie „Nach dem Export Word-Seriendruck starten“.
 
 Es können Sammel-E-Mails an die Mitglieder solcher Personengruppen gesendet und deren Daten exportiert werden (zum Beispiel in Excel). Zum Löschen von Mitgliedern wird im Fenster „Personengruppen bearbeiten“ zuerst auf der Karte Übersicht der „Name der Gruppe“ gewählt, auf der Karte Personen wird dann die markierte mit – („Datensatz löschen“) und nach Rückfrage-OK aus der Liste entfernt.
-
-Quelle: [Personengruppen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Personengruppen&oldid=1629)

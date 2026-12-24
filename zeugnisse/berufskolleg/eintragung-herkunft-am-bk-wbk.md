@@ -31,5 +31,3 @@ Hier können Sie über das „+“-Zeichen die benötigten Eintragungen ergänze
 ![Herkunftbk3](/bilder/zeugnisse/berufskolleg/herkunftbk3.jpg)
 
 Nach dieser Vorbereitung lassen sich die notwendigen Eintragungen beim Schüler durchführen.
-
-Quelle: [Eintragung Herkunft am BK/WBK – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Eintragung+Herkunft+am+BK%2FWBK&oldid=2329)

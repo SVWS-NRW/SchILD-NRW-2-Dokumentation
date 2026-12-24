@@ -11,5 +11,3 @@ Das Einschulungsjahr befindet sich auf der Karteikarte [Individualdaten II](/sch
 Obwohl das Datenfeld für die Schulbesuchsjahre ausgegraut ist, weil hier ein berechneter Wert steht, können Sie dort manuell die Schulbesuchsjahre verändern. Sollte dort also aus irgendeinem Grund ein anderer Wert stehen, als zum Beispiel in der Schulbescheinigung gewünscht, so kann dies einfach "übertippt" werden.
 
 Bitte bedenken Sie aber, dass der Gruppenprozess Schulbesuchsjahre neu berechnen dann wieder den alten Wert einträgt!
-
-Quelle: [Schulbesuchsjahre neu berechnen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Schulbesuchsjahre+neu+berechnen&oldid=1612)

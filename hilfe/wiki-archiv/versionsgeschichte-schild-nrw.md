@@ -46,15 +46,13 @@ Die Abitur-Gruppenprozesse sind jetzt wieder verfügbar, wenn alle SuS in der ak
 
 - Der BAN-Export wurde den Anforderungen entsprechend angepasst. Nähere Hinweise zum Export für das BAN-Portal finden Sie hier:
 
-[https://wiki.svws.nrw.de/mediawiki/index.php?title=Export_f%C3%BCr_BAN-Portal](/schild2/import-export-statistik/export-fuer-ban-portal)
+[Export für das BAN-Portal](/schild2/import-export-statistik/export-fuer-ban-portal)
 
 - Wird eine Klasse im Klassenkatalog neu angelegt, aber der Prozess abgebrochen, so entstehen Fehleinträge im Klassenkatalog (Klassen mit Kürzel \$\$\$\$). Diese Fehleinträge können nun über die Option "Extras/Automatische Prozesse ausführen" gelöscht werden.
 - In den Programmeinstellungen steht jetzt für den E-Mail-Versand die Option "E-Mails an mehrere Empfänger immer einzeln versenden" zur Verfügung. Wenn diese Option aktiviert ist, wird eine E-Mail, die an mehrere Empfänger adressiert ist, nicht als "Sammel-E-Mail" verschickt, sondern für jeden Empfänger als eine Einzel-E-Mail.
 - In der statkue.mdb und schulver.mdb wurden fehlende Einträge ergänzt. Insbesondere kann nun die Abgangsart R (Ohne Abschluss) für Abgänger aus der Deutschförderung ausgewählt werden.
 - Beim Filter I wird nun im Reiter Lernabschnitt/Leistungsdaten für das Feld Abschluss auch das Kürzel der Prüfungsordnung angezeigt.
-- Es steht nun ein Gruppenprozess "Alle Vornamen anpassen" zur Verfügung. Durch diesen Prozess wird der Rufname in das Feld "Alle Vornamen" übertragen, sofern das Feld "Alle Vornamen" nicht leer ist und der Rufname dort noch nicht vorhanden ist. Dies ist eine Vorbereitung für den Umstieg nach SchILD3. Nähere Informationen finden Sie im SchILD-NRW 23 Wiki:
-
-<https://schulverwaltungsinfos.nrw.de/svws/wiki/index.php?title=Alle_Vornamen_anpassen_(Gruppenprozesse_Allgemein)>
+- Es steht nun ein Gruppenprozess "Alle Vornamen anpassen" zur Verfügung. Durch diesen Prozess wird der Rufname in das Feld "Alle Vornamen" übertragen, sofern das Feld "Alle Vornamen" nicht leer ist und der Rufname dort noch nicht vorhanden ist. Dies ist eine Vorbereitung für den Umstieg nach SchILD3.
 
 Hinweis: Die Einträge der Vornamen können auch nach dem Umstieg angepasst werden, sofern eine Korrektur notwendig ist.
 
@@ -159,7 +157,7 @@ Beim BAN-Export wurde bei fehlendem Abschlusseintrag im Reiter aktuelles Halbjah
 
 ### Schulformunabhängige Änderungen
 
-- Es steht nun ein Export zur Verfügung, um Schülerinnen und Schüler im BAN-Portal anzumelden. Eine Anleitung finden Sie hier: [https://wiki.svws.nrw.de/mediawiki/index.php?title=Export_f%C3%BCr_BAN-Portal](/schild2/import-export-statistik/export-fuer-ban-portal)
+- Es steht nun ein Export zur Verfügung, um Schülerinnen und Schüler im BAN-Portal anzumelden. Eine Anleitung finden Sie hier: [Export für das BAN-Portal](/schild2/import-export-statistik/export-fuer-ban-portal)
 - Die Ersetzung der Platzhalter bei der Floskeleingabe wurde überarbeitet. Es kann nun angegeben werden, dass der Vorname nach einer festgelegten Anzahl erneut im Floskeltext genannt wird.
 
 ### Gymnasium
@@ -442,7 +440,7 @@ Ist das Datum neuer als bisher, wird eine rtf-Datei nachgeladen und in SchILD-NR
 - Das Löschen von Fächern im Grupenprozess dauerte u.U. sehr lange. Nun behoben.
 - Die Exporte für Lernplattformen wurden zusammengefasst und überarbeitet.
 - Es steht nun auch ein Export für SDS (SchoolDataSync) zur Verfügung.
-- Es wurde die Möglichkeit geschaffen, Lernplattformen und Zugangsdaten von Lehrkräften und Schüler\*innen zu verwalten. Näheres finden Sie hier: [https://wiki.svws.nrw.de/mediawiki/index.php?title=Lernplattformen](/schild2/unterricht-kataloge/lernplattformen)
+- Es wurde die Möglichkeit geschaffen, Lernplattformen und Zugangsdaten von Lehrkräften und Schüler\*innen zu verwalten. Näheres finden Sie hier: [Lernplattformen](/schild2/unterricht-kataloge/lernplattformen)
 - Es wurde eine Datenquelle Informatik für den Zeugnisdruck geschaffen, wenn man Informatik außerhalt der Fächergruppe Naturwissenschaften verwalten möchte. Dies ist aber optional.
 - Bei den Lehrkräften gibt es nun auch die Möglichkeit Einwilligungen zu verwalten. In den Einwilligungen unter Schulverwaltung gibt es nun die Option „Personenart“.
 - Der Reiter DSGVO wurde ein „Einwilligungen“ umbenannt. Hier können nun auch die Lernplattformen bei den Schülern und die Zustimmungen angelegt werden. (Auch per Gruppenprozess.)
@@ -1598,5 +1596,3 @@ In der Datenquelle für die Schüler-Anrede wurde bei minderjährigen Schülern 
 ### Sekundarschule
 
 - Die Abschluss-/Versetzungsberechnung für den Bildungsgang „Realschule auslaufend“ wurde nicht angestoßen. Dieser Fehler wurde behoben.
-
-Quelle: [Versionsgeschichte SchILD-NRW 2 – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Versionsgeschichte+Schild-NRW&oldid=6074)

@@ -57,5 +57,3 @@ Es ist nicht unbedingt notwendig, dass alle der nachfolgend beschriebenen Dateie
 Falls übergeordnete Daten nicht vorhanden sind, wird der entsprechende Datensatz nicht importiert und eine Meldung wird im Importprotokoll ausgegeben.
 
 - Schüler-Basisdaten und Schüler-Zusatzdaten können auch additiv importiert werden, das heißt Daten, die beim Erstimport noch nicht vorhanden waren, können in einem Zweitimport gefüllt werden. Falls bei einem Zweitimport Informationen leer sind, die in SchILD-NRW 2 schon vorhanden sind, so werden diese nicht verändert.
-
-Quelle: [Vorbemerkungen-Schnittstelle – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Vorbemerkungen-Schnittstelle&oldid=1817)

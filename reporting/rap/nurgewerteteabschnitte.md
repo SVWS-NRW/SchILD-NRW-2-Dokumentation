@@ -30,5 +30,3 @@ Abschnitte zeigen dürfen (zum Beispiel Abi-Übersichten). Wenn man für ein Sta
 auch die nicht gewerteten Abschnitte sehen will.
 
 **Zurück zu [RAP-Funktionen](/reporting/rap)**
-
-Quelle: [NurGewerteteAbschnitte – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=NurGewerteteAbschnitte&oldid=185)

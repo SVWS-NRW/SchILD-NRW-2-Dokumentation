@@ -63,5 +63,3 @@ Sollten Sie eine komplette Klasse mit Flüchtlingen gebildet haben, so wird auf 
 Sollten die Flüchtlingskinder auf Regelklassen verteilt sein und einzelne Deutschförderangebote erhalten, so bekommen die Schüler die Klassenart "Regelklasse", so wie alle anderen Schüler auch. Diese Schüler können dann über das Datum "Ende Eingliederungsphase" (Individual-Daten II) im Filter I gesucht werden, wenn Sie dieses Datum setzen.
 
 ![IK-AktHalbjahr](/bilder/schild2/schueler/ik-akthalbjahr.jpg)
-
-Quelle: [Eingabe von Flüchtlingskindern – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Eingabe+von+Fl%C3%BCchtlingskindern&oldid=5693)

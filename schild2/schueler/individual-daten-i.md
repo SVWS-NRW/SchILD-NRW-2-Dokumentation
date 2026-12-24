@@ -36,5 +36,3 @@ Hier können über ein Menü einige Funktionen erreicht werden:
 ## Aktuelle Laufbahndaten
 
 Der untere Bereich zeigt Klasse, Schuljahr und Halbjahr, Statistikjahrgang, Klassenart und Schulbesuchsjahre. Daneben stehen Schulgliederung, Organisationsform, Prüfungsordnung und das voraussichtliche Abschlussdatum.
-
-Quelle: [Individual-Daten I – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Individual-Daten+I&oldid=3714)

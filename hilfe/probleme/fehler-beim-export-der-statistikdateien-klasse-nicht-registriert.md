@@ -68,5 +68,3 @@ rem\
 rem Systemdateien\
 %WIN_DIR%\syswow64\regsvr32.exe %SYS_DIR%\comctl32.ocx\
 %WIN_DIR%\syswow64\regsvr32.exe %SYS_DIR%\comdlg32.ocx\
-
-Quelle: [Fehler beim Export der Statistikdateien - Klasse nicht registriert – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Fehler+beim+Export+der+Statistikdateien+-+Klasse+nicht+registriert&oldid=5469)

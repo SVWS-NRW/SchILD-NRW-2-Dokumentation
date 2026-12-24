@@ -47,5 +47,3 @@ Manchen (vorgeblichen) Fehler können Sie beheben, indem man die Einstellungen (
 Informationen über die Datenquellen erhalten Sie mit dem Klick auf das Symbol ![Symbol-Datenquellen](/bilder/reporting/verwaltung/symbol-datenquellen.png). Es erscheint eine Liste mit einer näheren Beschreibung der zur Verfügung stehenden Datenquellen.
 
 ![Informationen-Datenquellen](/bilder/reporting/verwaltung/informationen-datenquellen.png)
-
-Quelle: [Reportexplorer aufrufen – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Reportexplorer+aufrufen&oldid=2416)

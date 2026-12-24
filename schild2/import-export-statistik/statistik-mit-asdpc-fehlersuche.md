@@ -52,5 +52,3 @@ Wird ASDPC auf einem Monitor mit hoher Auflösung ausgeführt, werden die Inhalt
 ### Fehler mit den Schlüsseln
 
 Siehe hierzu die in der Praxis auftretenden Fehler im [Schlüsselmanagenent](/schild2/import-export-statistik/statistik-mit-asdpc-schluesselmanagement#mogliche-fehler-bei-ver-und-entschlusselung).
-
-Quelle: [Statistik mit ASDPC Fehlersuche – ursprüngliches Wiki](https://wiki.svws.nrw.de/mediawiki/index.php?title=Statistik+mit+ASDPC+Fehlersuche&oldid=5713)
